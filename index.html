@@ -576,7 +576,7 @@
       setText("#methodFooter",`Critério adotado: ${criterion} Multa de ${fmt(fineRate,2)}% sobre principal corrigido + juros. Honorários de ${fmt(feesRate,2)}% sobre ${$("#feesBase").value === "withFine" ? "principal + juros + multa" : "principal + juros"}. Abatimentos SISBAJUD deduzidos após multa e honorários. ${sourceNote} Última competência: ${latest}.`);
       setStatus(isReference
         ? "Teste de referência: valores reproduzidos com os acumulados fornecidos. Carregue a série mensal para outros períodos."
-        : `Cálculo realizado com índices locais até ${latest}. Confira os parâmetros e a série carregada antes de usar.`);
+        : `Cálculo realizado com ${dataSource === "índices oficiais" ? "séries oficiais validadas" : "índices importados localmente"} até ${latest}. Confira os parâmetros e a série antes de usar.`);
     }
 
     function collectForm() {
