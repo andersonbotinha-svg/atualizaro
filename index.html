@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#143b35">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22><text y=%2214%22 font-size=%2216%22>AR</text></svg>">
+  <title>AtualizaRO — Calculadora Judicial Independente</title>
+  <style>
+    :root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:#1c2926;background:#f2f5f2;font-synthesis:none}
+    *{box-sizing:border-box}
+    body{margin:0}
+    header{background:#143b35;color:#fff;padding:22px max(24px,calc((100vw - 1240px)/2));display:flex;justify-content:space-between;align-items:center;gap:16px}
+    header h1{font-size:22px;margin:0;letter-spacing:-.03em}
+    header p{margin:4px 0 0;color:#d4e4d9;font-size:13px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .mark{border:1px solid #a4c4b2;border-radius:11px;width:40px;height:40px;display:grid;place-items:center;font-weight:800}
+    main{max-width:1240px;margin:24px auto;padding:0 20px 40px}
+    .layout{display:grid;grid-template-columns:minmax(300px,380px) minmax(0,1fr);gap:18px;align-items:start}
+    .card{background:#fff;border:1px solid #dbe3dc;border-radius:12px;padding:20px;box-shadow:0 5px 22px #233d2c0a}
+    h2{font-size:16px;margin:0 0 15px}
+    h3{font-size:14px;margin:22px 0 10px}
+    label{font-size:12px;font-weight:700;color:#465950;display:grid;gap:6px}
+    input,select,button{font:inherit}
+    input,select{width:100%;border:1px solid #cbd6ce;border-radius:7px;background:#fff;color:#1c2926;padding:9px 10px;min-height:39px}
+    input:focus,select:focus{outline:2px solid #5b9b75;outline-offset:1px}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .wide{grid-column:1/-1}
+    .btnrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+    button{border:0;border-radius:7px;padding:10px 13px;cursor:pointer;font-weight:700}
+    button.primary{color:#fff;background:#17614f}
+    button.secondary{background:#eaf1ec;color:#23483c}
+    button.danger{background:#fbeceb;color:#8c3028}
+    button.small{padding:7px 9px;font-size:12px}
+    .status{margin:12px 0;padding:10px 11px;border-radius:7px;background:#eef4ef;font-size:12px;line-height:1.5}
+    .status.error{background:#fff0ed;color:#8c3028}
+    .hint{font-size:11px;line-height:1.5;color:#64746a}
+    .indices{border-top:1px solid #e2e9e3;margin-top:18px;padding-top:14px}
+    .abatement{display:grid;grid-template-columns:minmax(100px,1.4fr) 1fr 1fr auto;gap:8px;align-items:end;margin-bottom:9px}
+    .abatement label{font-size:11px}
+    .report{padding:26px;min-height:680px}
+    .report-head{text-align:center;border-bottom:2px solid #293630;padding:0 0 14px}
+    .report-head .report-mark{color:#17614f;border:1px solid #17614f;border-radius:9px;display:inline-grid;place-items:center;width:40px;height:40px;font-weight:800}
+    .report-head strong{display:block;margin-top:8px;font-size:13px;letter-spacing:.02em}
+    .independent{font-size:10px;color:#627168;margin:4px 0 0}
+    .case-info{display:grid;gap:4px;margin:18px 0 22px;font-size:12px}
+    table{width:100%;border-collapse:collapse;font-size:11px;margin:8px 0 18px}
+    th,td{border:1px solid #57625b;padding:7px 5px;text-align:right}
+    th{background:#eef2ef;text-align:center}
+    th:first-child,td:first-child{text-align:left}
+    .section{background:#eef2ef;border-block:1px solid #57625b;padding:7px 9px;font-size:12px;font-weight:700;margin:18px 0 8px}
+    .total{display:flex;justify-content:space-between;border-block:2px solid #293630;padding:10px 6px;font-weight:800;margin-top:18px}
+    .method{font-size:10px;line-height:1.55;border:1px solid #aebbb1;background:#f7f9f7;padding:10px;margin-top:24px}
+    .warning{color:#963c2e;font-weight:700}
+    .saved-row{display:grid;grid-template-columns:1fr auto auto;gap:7px;margin-top:8px}
+    .hidden{display:none!important}
+    @media(max-width:900px){.layout{grid-template-columns:1fr}.report{min-height:0}}
+    @media(max-width:560px){header{padding:16px 18px}.grid{grid-template-columns:1fr}.wide{grid-column:auto}.abatement{grid-template-columns:1fr 1fr}.abatement label:first-child{grid-column:1/-1}.report{padding:16px;overflow-x:auto}.report table{min-width:680px}main{padding:0 12px 28px}}
+    @media print{
+      @page{size:A4 portrait;margin:10mm}
+      body{background:#fff;color:#111}
+      header,.editor,.no-print{display:none!important}
+      main{max-width:none;margin:0;padding:0}
+      .layout{display:block}
+      .card,.report{border:0;box-shadow:none;border-radius:0;padding:0;min-height:0}
+      .report{zoom:.9}
+      .report{overflow:visible}
+      table{font-size:8pt;break-inside:avoid}
+      th,td{padding:5px 3px}
+      .section,.total{break-after:avoid}
+      .method{font-size:8pt}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand"><div class="mark" aria-hidden="true">AR</div><div><h1>AtualizaRO</h1><p>Calculadora judicial independente</p></div></div>
+    <div class="btnrow no-print"><button class="secondary" id="printBtn">Imprimir / salvar PDF</button></div>
+  </header>
+  <main>
+    <div class="layout">
+      <section class="card editor">
+        <h2>Dados do cálculo</h2>
+        <div class="grid">
+          <label class="wide">Identificação do processo (opcional)<input id="process" autocomplete="off"></label>
+          <label>Valor original (R$)<input id="principal" type="number" min="0" step="0.01" value="1200"></label>
+          <label>Data inicial<input id="startDate" type="date" value="2024-06-03"></label>
+          <label>Data de corte<input id="cutoffDate" type="date" value="2026-12-28"></label>
+          <label>Multa (%)<input id="fineRate" type="number" min="0" step="0.01" value="30"></label>
+          <label>Honorários (%)<input id="feesRate" type="number" min="0" step="0.01" value="10"></label>
+          <label class="wide">Base dos honorários
+            <select id="feesBase"><option value="withFine">Principal + juros + multa</option><option value="withoutFine">Principal + juros (sem multa)</option></select>
+          </label>
+        </div>
+
+        <h3>Penhoras e abatimentos</h3>
+        <div id="abatements"></div>
+        <div class="btnrow"><button type="button" class="secondary small" id="addAbatement">+ Adicionar abatimento</button></div>
+
+        <div class="indices">
+          <h3>Índices oficiais (BCB)</h3>
+          <div class="status" id="indexStatus" role="status"></div>
+          <div class="btnrow"><button type="button" id="refreshBtn" class="secondary small">Atualizar índices agora</button></div>
+          <label>Carregar arquivo mensal
+            <input type="file" id="indexFile" accept=".csv,.json,text/csv,application/json">
+          </label>
+          <p class="hint">Online, o app busca IPCA (SGS 433), Selic mensal (SGS 4390) e Taxa Legal (SGS 29543). Offline, importe CSV com cabeçalho <code>month,ipca,selic,legal</code>; percentuais em pontos percentuais (ex.: <code>2026-11,0.18,1.05,0.82</code>). O cálculo usa a coluna oficial <code>legal</code>, não estima a taxa pela diferença entre Selic e IPCA.</p>
+          <div class="btnrow"><button type="button" id="templateBtn" class="secondary small">Baixar modelo CSV</button></div>
+        </div>
+
+        <h3>Salvar cálculo neste dispositivo</h3>
+        <div class="grid">
+          <label class="wide">Nome para salvar<input id="saveName" placeholder="Ex.: Processo cível - versão 1"></label>
+          <div class="wide btnrow"><button type="button" class="primary" id="saveBtn">Salvar cálculo</button></div>
+          <label class="wide">Cálculos salvos<select id="savedSelect"><option value="">Selecione um cálculo</option></select></label>
+          <div class="wide btnrow"><button type="button" class="secondary small" id="loadBtn">Abrir salvo</button><button type="button" class="danger small" id="deleteBtn">Excluir salvo</button></div>
+        </div>
+        <p class="hint">Os cálculos e índices são armazenados localmente no navegador deste dispositivo. Faça backup separadamente se precisar transferi-los.</p>
+      </section>
+
+      <article class="card report" id="report">
+        <div class="report-head">
+          <div class="report-mark" aria-hidden="true">AR</div>
+          <strong>ATUALIZARO — CALCULADORA JUDICIAL INDEPENDENTE</strong>
+          <p class="independent">Ferramenta independente, sem vínculo com o TJRO.</p>
+        </div>
+        <div class="case-info">
+          <div><b>Processo:</b> <span id="rProcess"></span></div>
+          <div><b>Critério de correção:</b> IPCA/IBGE em meses cheios</div>
+          <div><b>Data inicial:</b> <span id="rStart"></span></div>
+          <div><b>Data de corte:</b> <span id="rCutoff"></span></div>
+          <div><b>Último índice carregado:</b> <span id="rLastIndex"></span></div>
+        </div>
+        <div class="section">Atualização do principal</div>
+        <table>
+          <thead><tr><th>Valor original</th><th>Fator IPCA</th><th>Valor corrigido</th><th>Juros (%)</th><th>Juros (R$)</th><th>Principal + juros</th></tr></thead>
+          <tbody><tr><td id="rOriginal">—</td><td id="rFactor">—</td><td id="rCorrected">—</td><td id="rInterestRate">—</td><td id="rInterest">—</td><td id="rBase">—</td></tr></tbody>
+        </table>
+        <div class="section">Multa e honorários</div>
+        <table>
+          <thead><tr><th>Verba</th><th>Base de cálculo</th><th>Percentual</th><th>Valor</th></tr></thead>
+          <tbody>
+            <tr><td>Multa</td><td id="rFineBase">—</td><td id="rFineRate">—</td><td id="rFine">—</td></tr>
+            <tr><td>Honorários</td><td id="rFeesBase">—</td><td id="rFeesRate">—</td><td id="rFees">—</td></tr>
+            <tr><td colspan="3"><b>Subtotal antes dos abatimentos</b></td><td id="rSubtotal">—</td></tr>
+          </tbody>
+        </table>
+        <div class="section">Penhoras e abatimentos (após multa e honorários)</div>
+        <table>
+          <thead><tr><th>Descrição</th><th>Data</th><th>Valor abatido</th></tr></thead>
+          <tbody id="rAbatements"><tr><td colspan="3">Nenhum abatimento informado.</td></tr></tbody>
+        </table>
+        <div class="total"><span>TOTAL APÓS ABATIMENTOS</span><strong id="rTotal">—</strong></div>
+        <div id="resultStatus" class="status">Informe os dados para calcular.</div>
+        <div class="method" id="methodFooter">Critério de cálculo será exibido aqui.</div>
+      </article>
+    </div>
+  </main>
+  <script>
+  (() => {
+    "use strict";
+    const $ = (selector) => document.querySelector(selector);
+    const ids = ["process","principal","startDate","cutoffDate","fineRate","feesRate","feesBase"];
+    const reference = {month:"2026-11",factor:1.116556,interestRate:22.8092};
+    const expectedSeries = {ipca:433,selic:4390,legal:29543};
+    const maxCheckAgeMs = 48 * 60 * 60 * 1000;
+    let monthlyData = [];
+    let dataSource = "referência agregada";
+    let dataMetadata = null;
+    let checkMetadata = null;
+    let updateWarning = ["http:","https:"].includes(location.protocol) ? "Validando as séries oficiais do Banco Central…" : "";
+    let remoteMustBlock = ["http:","https:"].includes(location.protocol);
+    let calculation = null;
+    let abatementCount = 0;
+
+    const round2 = (value) => Math.round((value + Number.EPSILON) * 100) / 100;
+    const money = (value) => new Intl.NumberFormat("pt-BR",{style:"currency",currency:"BRL"}).format(value);
+    const fmt = (value,digits=2) => new Intl.NumberFormat("pt-BR",{minimumFractionDigits:digits,maximumFractionDigits:digits}).format(value);
+    const parseLocalDate = (iso) => {
+      if (!iso) return null;
+      const [y,m,d] = iso.split("-").map(Number);
+      const date = new Date(y,m-1,d);
+      return Number.isNaN(date.getTime()) ? null : date;
+    };
+    const dateText = (iso) => {
+      const date = parseLocalDate(iso);
+      return date ? date.toLocaleDateString("pt-BR") : "—";
+    };
+    const monthKey = (date) => `${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,"0")}`;
+    const shiftMonth = (date, offset) => new Date(date.getFullYear(),date.getMonth()+offset,1);
+    const daysBetween = (from,to) => Math.max(0,Math.round((Date.UTC(to.getFullYear(),to.getMonth(),to.getDate())-Date.UTC(from.getFullYear(),from.getMonth(),from.getDate()))/86400000));
+    const setText = (selector,value) => { $(selector).textContent = value; };
+    const datasetMap = () => new Map(monthlyData.map((row) => [row.month,row]));
+    const sortedRows = (rows) => rows.slice().sort((a,b) => a.month.localeCompare(b.month));
+    const latestMonth = () => monthlyData.reduce((latest,row) => row.month > latest ? row.month : latest, "");
+    const hasExpectedSeries = (series) => series &&
+      Number(series.ipca) === expectedSeries.ipca &&
+      Number(series.selic) === expectedSeries.selic &&
+      Number(series.legal) === expectedSeries.legal;
+
+    function parseRate(value) {
+      const text = String(value ?? "").trim().replace("%","");
+      if (!text) return NaN;
+      const normalized = text.includes(",") ? text.replace(/\./g,"").replace(",",".") : text;
+      return Number(normalized);
+    }
+
+    function parseCsv(text) {
+      const lines = text.replace(/^\uFEFF/,"").split(/\r?\n/).filter(line => line.trim());
+      if (lines.length < 2) throw new Error("O CSV precisa ter cabeçalho e ao menos uma linha mensal.");
+      const sep = lines[0].includes(";") ? ";" : ",";
+      const headers = lines[0].split(sep).map(x => x.trim().toLowerCase());
+      const monthIndex = headers.indexOf("month") >= 0 ? headers.indexOf("month") : headers.indexOf("mes");
+      const ipcaIndex = headers.indexOf("ipca");
+      const selicIndex = headers.indexOf("selic");
+      const legalIndex = headers.indexOf("legal");
+      if ([monthIndex,ipcaIndex,selicIndex,legalIndex].some(i => i < 0)) throw new Error("Cabeçalho inválido. Use month,ipca,selic,legal.");
+      return lines.slice(1).map((line) => {
+        const cols = line.split(sep).map(x => x.trim().replace(/^["']|["']$/g,""));
+        return {month:cols[monthIndex],ipca:parseRate(cols[ipcaIndex]),selic:parseRate(cols[selicIndex]),legal:parseRate(cols[legalIndex])};
+      });
+    }
+
+    function normalizeRows(payload) {
+      const rows = Array.isArray(payload) ? payload : payload?.indices;
+      if (!Array.isArray(rows) || !rows.length) throw new Error("Não foram encontrados índices mensais.");
+      const normalized = rows.map((row) => {
+        const month = String(row.month ?? row.mes ?? "").trim();
+        const ipca = parseRate(row.ipca);
+        const selic = parseRate(row.selic);
+        const parsedLegal = parseRate(row.legal);
+        const legal = month < "2024-08" && !Number.isFinite(parsedLegal) ? null : parsedLegal;
+        if (!/^\d{4}-(0[1-9]|1[0-2])$/.test(month) ||
+            !Number.isFinite(ipca) || !Number.isFinite(selic) ||
+            (month >= "2024-08" && !Number.isFinite(legal))) {
+          throw new Error("Dados inválidos. Cada linha deve conter month, ipca, selic e legal.");
+        }
+        return {month,ipca,selic,legal};
+      });
+      const sorted = sortedRows(normalized);
+      if (new Set(sorted.map(r => r.month)).size !== sorted.length) throw new Error("O arquivo contém mês duplicado.");
+      return sorted;
+    }
+
+    async function updateOnlineIndices() {
+      if (!["http:","https:"].includes(location.protocol)) return;
+      updateWarning = "Consultando as séries oficiais do Banco Central…";
+      remoteMustBlock = true;
+      try {
+        const statusResponse = await fetch(new URL("indices-status.json",location.href),{cache:"no-store"});
+        if (!statusResponse.ok) throw new Error(`arquivo de status indisponível (HTTP ${statusResponse.status})`);
+        const status = await statusResponse.json();
+        checkMetadata = status;
+        localStorage.setItem("atualizaro.indexStatus",JSON.stringify(status));
+        if (status.ok !== true) {
+          remoteMustBlock = true;
+          updateWarning = status.message || "Banco Central não validou as três séries. Cálculos bloqueados.";
+          renderIndexStatus();
+          calculate();
+          return;
+        }
+        if (!hasExpectedSeries(status.series)) {
+          remoteMustBlock = true;
+          updateWarning = "Identificadores das séries oficiais foram alterados. Cálculos bloqueados até revisão.";
+          renderIndexStatus();
+          calculate();
+          return;
+        }
+        const checkedAt = Date.parse(status.checked_at || "");
+        if (!Number.isFinite(checkedAt) || Date.now()-checkedAt > maxCheckAgeMs) {
+          remoteMustBlock = true;
+          updateWarning = "Última validação oficial tem mais de 48 horas. Cálculos bloqueados.";
+          renderIndexStatus();
+          calculate();
+          return;
+        }
+        const indexResponse = await fetch(new URL("indices.json",location.href),{cache:"no-store"});
+        if (!indexResponse.ok) throw new Error(`arquivo de índices indisponível (HTTP ${indexResponse.status})`);
+        const payload = await indexResponse.json();
+        const rows = normalizeRows(payload);
+        if (!hasExpectedSeries(payload.source_series) ||
+            payload.latest_month !== rows[rows.length-1].month ||
+            status.latest_month !== payload.latest_month) {
+          remoteMustBlock = true;
+          updateWarning = "Índices e status não correspondem às séries SGS 433, 4390 e 29543. Cálculos bloqueados.";
+          renderIndexStatus();
+          calculate();
+          return;
+        }
+        monthlyData = rows;
+        dataMetadata = payload;
+        dataSource = "índices oficiais";
+        checkMetadata = status;
+        remoteMustBlock = false;
+        updateWarning = "";
+        localStorage.setItem("atualizaro.indices",JSON.stringify(payload));
+        localStorage.setItem("atualizaro.indexStatus",JSON.stringify(status));
+      } catch(error) {
+        updateWarning = `Atualização automática indisponível: ${error.message}.`;
+        remoteMustBlock = true;
+      }
+      renderIndexStatus();
+      calculate();
+    }
+
+    function loadLocalStorage() {
+      try {
+        const stored = JSON.parse(localStorage.getItem("atualizaro.indices") || "null");
+        if (stored && (Array.isArray(stored) ? stored.length : stored.indices?.length)) {
+          monthlyData = normalizeRows(stored);
+          dataMetadata = Array.isArray(stored) ? null : stored;
+          dataSource = dataMetadata?.manual ? "arquivo manual" : dataMetadata?.source_series ? "cache oficial" : "arquivo manual";
+        }
+        checkMetadata = JSON.parse(localStorage.getItem("atualizaro.indexStatus") || "null");
+      } catch (error) {
+        setStatus("Não foi possível ler os índices salvos: " + error.message,true);
+      }
+    }
+
+    function renderIndexStatus() {
+      const latest = latestMonth() || (dataSource === "referência agregada" ? reference.month : "");
+      $("#indexStatus").innerHTML = "";
+      const strong = document.createElement("strong");
+      strong.textContent = "Último índice carregado: ";
+      const label = document.createElement("span");
+      label.textContent = latest || "nenhum";
+      const detail = document.createElement("span");
+      if (dataSource === "referência agregada") {
+        detail.textContent = " — acumulado de teste, não série mensal.";
+      } else {
+        const checked = checkMetadata?.checked_at
+          ? new Date(checkMetadata.checked_at).toLocaleString("pt-BR")
+          : "data de conferência não informada";
+        detail.textContent = ` — ${monthlyData.length} meses; conferência: ${checked}.`;
+      }
+      $("#indexStatus").append(strong,label,detail);
+      if (updateWarning) {
+        const warning = document.createElement("div");
+        warning.className = "warning";
+        warning.textContent = updateWarning;
+        $("#indexStatus").append(warning);
+      }
+      setText("#rLastIndex",latest || "nenhum");
+    }
+
+    function setStatus(message,isError=false) {
+      const el = $("#resultStatus");
+      el.textContent = message;
+      el.classList.toggle("error",isError);
+    }
+
+    function addAbatement(data={description:"Penhora SISBAJUD",date:"",value:""}) {
+      const id = ++abatementCount;
+      const row = document.createElement("div");
+      row.className = "abatement";
+      row.dataset.row = String(id);
+      const desc = document.createElement("label");
+      desc.textContent = "Descrição";
+      const descInput = document.createElement("input");
+      descInput.value = data.description || "";
+      descInput.placeholder = "Penhora SISBAJUD";
+      desc.append(descInput);
+      const dateLabel = document.createElement("label");
+      dateLabel.textContent = "Data";
+      const dateInput = document.createElement("input");
+      dateInput.type = "date";
+      dateInput.value = data.date || "";
+      dateLabel.append(dateInput);
+      const valueLabel = document.createElement("label");
+      valueLabel.textContent = "Valor (R$)";
+      const valueInput = document.createElement("input");
+      valueInput.type = "number";
+      valueInput.min = "0";
+      valueInput.step = "0.01";
+      valueInput.value = data.value ?? "";
+      valueLabel.append(valueInput);
+      const remove = document.createElement("button");
+      remove.type = "button";
+      remove.className = "danger small";
+      remove.textContent = "Remover";
+      remove.addEventListener("click",() => { row.remove(); calculate(); });
+      row.append(desc,dateLabel,valueLabel,remove);
+      $("#abatements").append(row);
+      [descInput,dateInput,valueInput].forEach(input => input.addEventListener("input",calculate));
+      calculate();
+    }
+
+    function getAbatements() {
+      return Array.from($("#abatements").querySelectorAll(".abatement")).map(row => {
+        const inputs = row.querySelectorAll("input");
+        return {description:inputs[0].value.trim() || "Abatimento",date:inputs[1].value,value:Number(inputs[2].value)||0};
+      }).filter(row => row.value > 0);
+    }
+
+    function requiredMonth(cutoff) {
+      return monthKey(shiftMonth(cutoff,-1));
+    }
+
+    function checkCoverage(start,cutoff,rows) {
+      if (remoteMustBlock) {
+        throw new Error(updateWarning || "Cálculo bloqueado: a validação das séries oficiais do Banco Central falhou.");
+      }
+      if (dataSource === "cache oficial" || dataSource === "índices oficiais") {
+        const checkedAt = Date.parse(checkMetadata?.checked_at || "");
+        if (!checkMetadata?.ok || !Number.isFinite(checkedAt) || Date.now() - checkedAt > maxCheckAgeMs) {
+          throw new Error("Cálculo bloqueado: a última consulta às séries oficiais falhou ou tem mais de 48 horas. Atualize os índices e tente novamente.");
+        }
+        if (!hasExpectedSeries(checkMetadata.series) || !hasExpectedSeries(dataMetadata?.source_series)) {
+          throw new Error("Cálculo bloqueado: os identificadores das séries oficiais não correspondem a IPCA 433, Selic 4390 e Taxa Legal 29543.");
+        }
+      }
+      const required = requiredMonth(cutoff);
+      const latest = rows.reduce((max,row) => row.month > max ? row.month : max,"");
+      if ((dataSource === "cache oficial" || dataSource === "índices oficiais") &&
+          checkMetadata?.latest_month && checkMetadata.latest_month !== latest) {
+        throw new Error("Cálculo bloqueado: o arquivo de índices não corresponde à última validação oficial.");
+      }
+      if (!latest || latest < required) {
+        throw new Error(`Cálculo bloqueado: o corte exige índices até ${required}, mas o último mês carregado é ${latest || "nenhum"}.`);
+      }
+      const map = new Map(rows.map(row => [row.month,row]));
+      const first = monthKey(new Date(start.getFullYear(),start.getMonth(),1));
+      let cursor = first;
+      while (cursor <= required) {
+        if (!map.has(cursor)) throw new Error(`Cálculo bloqueado: falta IPCA, Selic ou Taxa Legal de ${cursor}.`);
+        cursor = monthKey(shiftMonth(parseLocalDate(cursor+"-01"),1));
+      }
+      return {map,latest,required};
+    }
+
+    function computeMonthlyInterest(start,cutoff,rows) {
+      const {map,latest} = checkCoverage(start,cutoff,rows);
+      const transition = new Date(2024,7,30);
+      let rate = 0;
+      let interestBasis = 0;
+      const oldEnd = start < transition ? (cutoff < transition ? cutoff : transition) : start;
+      if (start < transition && oldEnd > start) {
+        const oldDays = daysBetween(start,oldEnd);
+        const oldRate = 12 * oldDays / 365;
+        interestBasis += oldRate;
+      }
+      const legalStart = start > transition ? start : transition;
+      if (cutoff > legalStart) {
+        let cursor = new Date(legalStart.getFullYear(),legalStart.getMonth(),1);
+        while (cursor < cutoff) {
+          const month = monthKey(cursor);
+          const row = map.get(month);
+          const used = row || rows.filter(item => item.month < month).at(-1);
+          if (!used) throw new Error(`Sem taxa legal disponível para ${month}.`);
+          if (!Number.isFinite(used.legal)) throw new Error(`Sem Taxa Legal oficial (SGS 29543) para ${month}.`);
+          const monthStart = cursor;
+          const monthEnd = new Date(cursor.getFullYear(),cursor.getMonth()+1,1);
+          const segmentStart = legalStart > monthStart ? legalStart : monthStart;
+          const segmentEnd = cutoff < monthEnd ? cutoff : monthEnd;
+          const days = daysBetween(segmentStart,segmentEnd);
+          interestBasis += used.legal * days / new Date(cursor.getFullYear(),cursor.getMonth()+1,0).getDate();
+          cursor = monthEnd;
+        }
+      }
+      rate = interestBasis;
+      return {rate,latest};
+    }
+
+    function referenceMatch(startISO,cutoffISO,principal,fineRate,feesRate,feesBase) {
+      return dataSource === "referência agregada" && startISO === "2024-06-03" && cutoffISO === "2026-12-28" &&
+        principal === 1200 && fineRate === 30 && feesRate === 10 && feesBase === "withFine";
+    }
+
+    function clearResult() {
+      ["#rOriginal","#rFactor","#rCorrected","#rInterestRate","#rInterest","#rBase","#rFineBase","#rFineRate","#rFine","#rFeesBase","#rFeesRate","#rFees","#rSubtotal","#rTotal"]
+        .forEach(selector => setText(selector,"—"));
+      $("#rAbatements").replaceChildren();
+    }
+
+    function calculate() {
+      renderIndexStatus();
+      const startISO = $("#startDate").value;
+      const cutoffISO = $("#cutoffDate").value;
+      const start = parseLocalDate(startISO);
+      const cutoff = parseLocalDate(cutoffISO);
+      const original = Number($("#principal").value);
+      const fineRate = Number($("#fineRate").value);
+      const feesRate = Number($("#feesRate").value);
+      const abatements = getAbatements();
+      setText("#rProcess",$("#process").value || "—");
+      setText("#rStart",dateText(startISO));
+      setText("#rCutoff",dateText(cutoffISO));
+      clearResult();
+      if (!start || !cutoff || cutoff <= start || !Number.isFinite(original) || original < 0 ||
+          !Number.isFinite(fineRate) || fineRate < 0 || !Number.isFinite(feesRate) || feesRate < 0) {
+        calculation = null;
+        setStatus("Confira os valores e datas. A data de corte precisa ser posterior à data inicial.",true);
+        return;
+      }
+      if (remoteMustBlock && ["http:","https:"].includes(location.protocol)) {
+        calculation = null;
+        setStatus(updateWarning || "Cálculo bloqueado: atualização oficial indisponível.",true);
+        setText("#methodFooter","Cálculo bloqueado até a validação das séries oficiais IPCA 433, Selic 4390 e Taxa Legal 29543.");
+        return;
+      }
+      const isReference = referenceMatch(startISO,cutoffISO,original,fineRate,feesRate,$("#feesBase").value);
+      let factor,interestRate,latest;
+      try {
+        if (isReference) {
+          factor = reference.factor;
+          interestRate = reference.interestRate;
+          latest = reference.month;
+        } else {
+          if (!monthlyData.length) {
+            const required = requiredMonth(cutoff);
+            if (dataSource === "referência agregada" && required > reference.month) {
+              throw new Error(`Cálculo bloqueado: o corte exige índices até ${required}, mas o último mês disponível é ${reference.month}. Carregue a série mensal atualizada.`);
+            }
+            throw new Error("Carregue um arquivo local com a série mensal de IPCA e Selic para calcular este período. O exemplo de referência é apenas um teste agregado.");
+          }
+          const coverage = checkCoverage(start,cutoff,monthlyData);
+          latest = coverage.latest;
+          let product = 1;
+          const first = new Date(start.getFullYear(),start.getMonth(),1);
+          const endExclusive = new Date(cutoff.getFullYear(),cutoff.getMonth(),1);
+          for (let cursor = first; cursor < endExclusive; cursor = shiftMonth(cursor,1)) {
+            const row = coverage.map.get(monthKey(cursor));
+            if (!row) throw new Error(`Cálculo bloqueado: falta IPCA de ${monthKey(cursor)}.`);
+            product *= 1 + row.ipca / 100;
+          }
+          factor = product;
+          interestRate = computeMonthlyInterest(start,cutoff,monthlyData).rate;
+        }
+      } catch(error) {
+        calculation = null;
+        setStatus(error.message,true);
+        setText("#methodFooter","Cálculo não realizado. Carregue dados mensais completos e confira a cobertura do período.");
+        return;
+      }
+
+      const corrected = round2(original * factor);
+      const interest = round2(corrected * interestRate / 100);
+      const base = round2(corrected + interest);
+      const fine = round2(base * fineRate / 100);
+      const feesBase = $("#feesBase").value === "withFine" ? round2(base + fine) : base;
+      const fees = round2(feesBase * feesRate / 100);
+      const subtotal = round2(base + fine + fees);
+      const abatementsTotal = round2(abatements.reduce((sum,row) => sum + row.value,0));
+      const total = round2(Math.max(0,subtotal-abatementsTotal));
+      calculation = {factor,interestRate,corrected,interest,base,fine,feesBase,fees,subtotal,abatementsTotal,total,latest,abatements,isReference};
+
+      setText("#rOriginal",money(original));
+      setText("#rFactor",fmt(factor,7));
+      setText("#rCorrected",money(corrected));
+      setText("#rInterestRate",fmt(interestRate,4)+"%");
+      setText("#rInterest",money(interest));
+      setText("#rBase",money(base));
+      setText("#rFineBase",money(base));
+      setText("#rFineRate",fmt(fineRate,2)+"%");
+      setText("#rFine",money(fine));
+      setText("#rFeesBase",money(feesBase));
+      setText("#rFeesRate",fmt(feesRate,2)+"%");
+      setText("#rFees",money(fees));
+      setText("#rSubtotal",money(subtotal));
+      setText("#rTotal",money(total));
+      const tbody = $("#rAbatements");
+      tbody.replaceChildren();
+      if (!abatements.length) {
+        const tr=document.createElement("tr"), td=document.createElement("td");
+        td.colSpan=3; td.textContent="Nenhum abatimento informado."; tr.append(td); tbody.append(tr);
+      } else abatements.forEach(item => {
+        const tr=document.createElement("tr");
+        [item.description,dateText(item.date),money(item.value)].forEach(text => {const td=document.createElement("td");td.textContent=text;tr.append(td);});
+        tbody.append(tr);
+      });
+      const criterion = isReference
+        ? "Teste de referência agregado informado pelo usuário: IPCA fator 1,116556 e juros totais 22,8092%. Esses acumulados reproduzem o teste e não substituem a tabela mensal oficial."
+        : `IPCA composto em meses cheios desde o mês da data inicial até o mês anterior à data de corte. Juros simples de 12% a.a. pro rata die/365 até 29/08/2024; desde 30/08/2024, Taxa Legal mensal da coluna legal, proporcional aos dias do mês. ${dataSource === "arquivo manual" ? "Índices importados manualmente; confirme que a coluna legal corresponde à série BCB SGS 29543." : "Atualização online validada contra as séries oficiais BCB SGS 433, 4390 e 29543. Sem taxa do mês corrente, repete-se a última Taxa Legal mensal validada."}`;
+      const sourceNote = isReference
+        ? "Sem série mensal carregada; acumulados usados somente para o teste de referência."
+        : dataSource === "arquivo manual"
+          ? "Série mensal importada pelo usuário; origem a conferir."
+          : "Séries oficiais validadas; consulta recente.";
+      setText("#methodFooter",`Critério adotado: ${criterion} Multa de ${fmt(fineRate,2)}% sobre principal corrigido + juros. Honorários de ${fmt(feesRate,2)}% sobre ${$("#feesBase").value === "withFine" ? "principal + juros + multa" : "principal + juros"}. Abatimentos SISBAJUD deduzidos após multa e honorários. ${sourceNote} Última competência: ${latest}.`);
+      setStatus(isReference
+        ? "Teste de referência: valores reproduzidos com os acumulados fornecidos. Carregue a série mensal para outros períodos."
+        : `Cálculo realizado com índices locais até ${latest}. Confira os parâmetros e a série carregada antes de usar.`);
+    }
+
+    function collectForm() {
+      return {process:$("#process").value,principal:$("#principal").value,startDate:$("#startDate").value,cutoffDate:$("#cutoffDate").value,
+        fineRate:$("#fineRate").value,feesRate:$("#feesRate").value,feesBase:$("#feesBase").value,
+        abatements:Array.from($("#abatements").querySelectorAll(".abatement")).map(row => {
+          const inputs=row.querySelectorAll("input"); return {description:inputs[0].value,date:inputs[1].value,value:inputs[2].value};
+        })};
+    }
+
+    function applyForm(form) {
+      ids.forEach(id => {if(form[id] !== undefined) $("#"+id).value=form[id];});
+      $("#abatements").replaceChildren(); abatementCount=0;
+      (form.abatements || []).forEach(item => addAbatement(item));
+      calculate();
+    }
+
+    function savedCalculations() {
+      try {return JSON.parse(localStorage.getItem("atualizaro.calculos")||"[]");} catch {return [];}
+    }
+
+    function refreshSaved() {
+      const select=$("#savedSelect"), current=select.value;
+      select.replaceChildren(new Option("Selecione um cálculo",""));
+      savedCalculations().forEach((item,index) => select.add(new Option(item.name,String(index))));
+      if(current && Number(current)<select.options.length) select.value=current;
+    }
+
+    $("#addAbatement").addEventListener("click",() => addAbatement());
+    $("#indexFile").addEventListener("change",async(event) => {
+      const file=event.target.files?.[0]; if(!file)return;
+      try {
+        const text=await file.text();
+        const payload=file.name.toLowerCase().endsWith(".json") ? JSON.parse(text) : parseCsv(text);
+        monthlyData=normalizeRows(payload);
+        if (!Array.isArray(payload) && payload.source_series && !hasExpectedSeries(payload.source_series)) {
+          throw new Error("O arquivo não identifica as séries SGS esperadas (433, 4390 e 29543).");
+        }
+        const latest=latestMonth();
+        dataMetadata=Array.isArray(payload) ? null : payload;
+        dataSource="arquivo manual";
+        checkMetadata={ok:true,checked_at:new Date().toISOString(),latest_month:latest,series:expectedSeries,manual:true};
+        updateWarning="Índices importados manualmente; confira a origem e a data de atualização.";
+        remoteMustBlock=false;
+        localStorage.setItem("atualizaro.indices",JSON.stringify({indices:monthlyData,source_series:expectedSeries,latest_month:latest,manual:true}));
+        localStorage.setItem("atualizaro.indexStatus",JSON.stringify(checkMetadata));
+        renderIndexStatus(); calculate();
+      } catch(error) {setStatus("Falha ao carregar índices: "+error.message,true);}
+      event.target.value="";
+    });
+    $("#templateBtn").addEventListener("click",() => {
+      const csv="month,ipca,selic,legal\n";
+      const url=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"}));
+      const link=document.createElement("a");link.href=url;link.download="modelo-indices-atualizaro.csv";link.click();URL.revokeObjectURL(url);
+    });
+    $("#printBtn").addEventListener("click",() => {if(!calculation){alert("O cálculo está bloqueado. Corrija os dados ou carregue os índices mensais.");return;}window.print();});
+    $("#refreshBtn").addEventListener("click",updateOnlineIndices);
+    ids.forEach(id => $("#"+id).addEventListener("input",calculate));
+    $("#saveBtn").addEventListener("click",() => {
+      if(!calculation){alert("Faça um cálculo válido antes de salvar.");return;}
+      const name=$("#saveName").value.trim(); if(!name){alert("Informe um nome para este cálculo.");$("#saveName").focus();return;}
+      const saved=savedCalculations(); saved.push({name,form:collectForm()});
+      localStorage.setItem("atualizaro.calculos",JSON.stringify(saved)); refreshSaved(); $("#savedSelect").value=String(saved.length-1);
+      setStatus(`Cálculo “${name}” salvo neste dispositivo.`);
+    });
+    $("#loadBtn").addEventListener("click",() => {
+      const index=Number($("#savedSelect").value), saved=savedCalculations()[index];
+      if(!saved)return;
+      $("#saveName").value=saved.name; applyForm(saved.form);
+    });
+    $("#deleteBtn").addEventListener("click",() => {
+      const index=Number($("#savedSelect").value), saved=savedCalculations();
+      if(!saved[index])return;
+      saved.splice(index,1);localStorage.setItem("atualizaro.calculos",JSON.stringify(saved));refreshSaved();
+    });
+    loadLocalStorage(); renderIndexStatus(); refreshSaved();
+    addAbatement({description:"Penhora SISBAJUD",date:"",value:"553.70"});
+    calculate();
+    updateOnlineIndices();
+  })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "ok": false,
+  "checked_at": null,
+  "latest_month": null,
+  "series": {
+    "ipca": 433,
+    "selic": 4390,
+    "legal": 29543
+  },
+  "message": "As séries oficiais ainda não foram atualizadas. Cálculos bloqueados até validação."
+}

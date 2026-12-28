@@ -1,0 +1,11 @@
+{
+  "source": "Banco Central do Brasil — SGS",
+  "source_series": {
+    "ipca": 433,
+    "selic": 4390,
+    "legal": 29543
+  },
+  "latest_month": null,
+  "updated_at": null,
+  "indices": []
+}
