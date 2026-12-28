@@ -71,7 +71,8 @@ def fetch_series(series_id: int, start: date, end: date) -> dict[str, Decimal]:
             raise IndexUpdateError(f"Não foi possível consultar a série SGS {series_id}.") from exc
 
         if not isinstance(raw, list) or not raw:
-            raise IndexUpdateError(f"A série SGS {series_id} não retornou dados no período consultado.")
+            chunk_start = chunk_end + timedelta(days=1)
+            continue
 
         for item in raw:
             try:
@@ -85,6 +86,8 @@ def fetch_series(series_id: int, start: date, end: date) -> dict[str, Decimal]:
             monthly[month] = value
 
         chunk_start = chunk_end + timedelta(days=1)
+    if not monthly:
+        raise IndexUpdateError(f"A série SGS {series_id} não retornou dados.")
     return monthly
 
 
@@ -146,7 +149,7 @@ def main() -> int:
     end = previous_complete_month(today)
     old = existing_payload()
     try:
-        start = date(2024, 6, 1)
+        start = date.fromisoformat(f"{START_MONTH}-01")
         ipca = fetch_series(SERIES["ipca"], start, end)
         selic = fetch_series(SERIES["selic"], start, end)
         legal = fetch_series(SERIES["legal"], date(2024, 8, 1), end)

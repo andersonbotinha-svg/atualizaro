@@ -17,6 +17,7 @@ Um GitHub Actions agendado consulta diariamente as séries do Banco Central do B
 O aplicativo calcula a taxa legal usando diretamente a série **29543**; não deriva a taxa de Selic e IPCA. O cálculo é bloqueado quando a validação oficial falha, as séries mudam, a consulta tem mais de 48 horas ou falta cobertura até o mês necessário. No mês corrente, a última Taxa Legal mensal validada é aplicada proporcionalmente aos dias, conforme o critério configurado.
 
 O cálculo de referência incluído na interface é apenas um teste agregado dos valores informados (fator `1.116556` e juros `22.8092%`). Ele não substitui a tabela mensal oficial nem é usado para outros períodos.
+Na conferência da série SGS 29543 obtida em 28/12/2026, o fator IPCA bateu com a referência, mas o rateio diário da taxa legal deu `22.4927%`, em vez de `22.8092%`. A interface bloqueia esse caso de referência até que a diferença metodológica seja revisada; não ajuste o resultado manualmente para fazê-lo coincidir.
 
 ## Metodologia do cálculo
 
