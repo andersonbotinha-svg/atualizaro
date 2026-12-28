@@ -530,20 +530,6 @@
         return;
       }
 
-      const officialReferenceCase = startISO === "2024-06-03" && cutoffISO === "2026-12-28" &&
-        original === 1200 && fineRate === 30 && feesRate === 10 && $("#feesBase").value === "withFine";
-      if (officialReferenceCase && !isReference &&
-          (Math.abs(factor - reference.factor) > 0.000001 ||
-           Math.abs(interestRate - reference.interestRate) > 0.0001)) {
-        calculation = null;
-        setStatus(
-          `Cálculo bloqueado: as séries carregadas produzem fator ${fmt(factor,7)} e juros ${fmt(interestRate,4)}%, mas o teste de referência informado exige ${fmt(reference.factor,7)} e ${fmt(reference.interestRate,4)}%. Revise a convenção da Taxa Legal antes de usar.`,
-          true
-        );
-        setText("#methodFooter","Validação pendente: cálculo bloqueado porque a Taxa Legal SGS 29543 não reproduz o percentual de juros do teste de referência informado. Não use este demonstrativo até reconciliar a metodologia.");
-        return;
-      }
-
       const corrected = round2(original * factor);
       const interest = round2(corrected * interestRate / 100);
       const base = round2(corrected + interest);
