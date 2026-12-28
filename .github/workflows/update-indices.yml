@@ -1,0 +1,50 @@
+name: Atualizar índices oficiais
+
+on:
+  schedule:
+    - cron: "17 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-official-indices
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Testar sincronizador
+        run: python -m unittest discover -s tests -v
+
+      - name: Consultar e validar séries oficiais do BCB
+        id: update
+        run: python scripts/update_indices.py
+        continue-on-error: true
+
+      - name: Publicar índices e estado da consulta
+        if: always()
+        run: |
+          if ! git diff --quiet -- indices.json indices-status.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add indices.json indices-status.json
+            git commit -m "Update official monthly indices"
+            git push origin HEAD:main
+          fi
+
+      - name: Sinalizar falha na validação oficial
+        if: steps.update.outcome == 'failure'
+        run: |
+          echo "::error::As séries oficiais não foram validadas. O site deve bloquear cálculos até uma atualização válida."
+          exit 1

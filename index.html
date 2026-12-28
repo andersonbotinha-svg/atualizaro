@@ -190,7 +190,6 @@
     const shiftMonth = (date, offset) => new Date(date.getFullYear(),date.getMonth()+offset,1);
     const daysBetween = (from,to) => Math.max(0,Math.round((Date.UTC(to.getFullYear(),to.getMonth(),to.getDate())-Date.UTC(from.getFullYear(),from.getMonth(),from.getDate()))/86400000));
     const setText = (selector,value) => { $(selector).textContent = value; };
-    const datasetMap = () => new Map(monthlyData.map((row) => [row.month,row]));
     const sortedRows = (rows) => rows.slice().sort((a,b) => a.month.localeCompare(b.month));
     const latestMonth = () => monthlyData.reduce((latest,row) => row.month > latest ? row.month : latest, "");
     const hasExpectedSeries = (series) => series &&
@@ -431,7 +430,6 @@
     function computeMonthlyInterest(start,cutoff,rows) {
       const {map,latest} = checkCoverage(start,cutoff,rows);
       const transition = new Date(2024,7,30);
-      let rate = 0;
       let interestBasis = 0;
       const oldEnd = start < transition ? (cutoff < transition ? cutoff : transition) : start;
       if (start < transition && oldEnd > start) {
@@ -457,8 +455,7 @@
           cursor = monthEnd;
         }
       }
-      rate = interestBasis;
-      return {rate,latest};
+      return {rate:interestBasis,latest};
     }
 
     function referenceMatch(startISO,cutoffISO,principal,fineRate,feesRate,feesBase) {

@@ -1,14 +1,15 @@
-name: AtualizaRO — índices e publicação
+name: Publicar AtualizaRO
 
 on:
   push:
     branches: [main]
-  schedule:
-    - cron: "17 12 * * *"
+  workflow_run:
+    workflows: ["Atualizar índices oficiais"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
@@ -27,53 +28,29 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Configurar GitHub Pages
+        id: pages
         uses: actions/configure-pages@v5
+        continue-on-error: true
         with:
           enablement: true
 
-      - name: Preparar Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.x"
-
-      - name: Testar atualização de índices
-        run: python -m unittest discover -s tests -v
-
-      - name: Consultar e validar séries oficiais do BCB
-        id: update
-        run: python scripts/update_indices.py
-        continue-on-error: true
-
-      - name: Publicar novos índices no repositório
-        if: always()
-        run: |
-          if ! git diff --quiet -- indices.json; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add indices.json
-            git commit -m "Update official monthly indices"
-            git push origin HEAD:main
-          fi
-
       - name: Preparar arquivos do site
-        if: always()
         run: |
           mkdir -p site
           cp index.html indices.json indices-status.json site/
 
       - name: Enviar artefato do Pages
-        if: always()
         uses: actions/upload-pages-artifact@v3
         with:
           path: site
 
       - name: Publicar no GitHub Pages
         id: deployment
-        if: always()
+        if: steps.pages.outcome == 'success'
         uses: actions/deploy-pages@v4
 
-      - name: Sinalizar falha na atualização dos índices
-        if: steps.update.outcome == 'failure'
+      - name: Informar habilitação manual necessária
+        if: steps.pages.outcome != 'success'
         run: |
-          echo "As séries oficiais não foram validadas; o site foi atualizado para bloquear os cálculos."
+          echo "::error::Não foi possível habilitar o GitHub Pages por falta de permissão da integração. Abra Settings > Pages neste repositório e escolha GitHub Actions em Build and deployment."
           exit 1

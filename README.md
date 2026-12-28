@@ -12,7 +12,7 @@ Calculadora judicial independente, sem vínculo com o TJRO. A página pública �
 
 ## Atualização e validação dos índices
 
-Um GitHub Actions agendado consulta diariamente as séries do Banco Central do Brasil (SGS): IPCA **433**, Selic acumulada mensal **4390** e Taxa Legal **29543**. O arquivo `indices.json` é atualizado no repositório quando os dados mudam. A publicação inclui o estado da última consulta.
+Um GitHub Actions agendado consulta diariamente as séries do Banco Central do Brasil (SGS): IPCA **433**, Selic acumulada mensal **4390** e Taxa Legal **29543**. O arquivo `indices.json` é atualizado no repositório quando os dados mudam. A publicação inclui o estado da última consulta. O workflow de sincronização é separado da hospedagem, então a atualização e o teste dos dados podem rodar mesmo antes de habilitar GitHub Pages.
 
 O aplicativo calcula a taxa legal usando diretamente a série **29543**; não deriva a taxa de Selic e IPCA. O cálculo é bloqueado quando a validação oficial falha, as séries mudam, a consulta tem mais de 48 horas ou falta cobertura até o mês necessário. No mês corrente, a última Taxa Legal mensal validada é aplicada proporcionalmente aos dias, conforme o critério configurado.
 
