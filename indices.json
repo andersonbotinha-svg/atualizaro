@@ -6,8 +6,2732 @@
     "legal": 29543
   },
   "latest_month": "2026-11",
-  "updated_at": "2026-12-28T22:18:49Z",
+  "updated_at": "2026-12-28T22:24:10Z",
   "indices": [
+    {
+      "month": "1986-08",
+      "ipca": 3.55,
+      "selic": 2.57,
+      "legal": null
+    },
+    {
+      "month": "1986-09",
+      "ipca": 1.72,
+      "selic": 2.94,
+      "legal": null
+    },
+    {
+      "month": "1986-10",
+      "ipca": 1.9,
+      "selic": 1.96,
+      "legal": null
+    },
+    {
+      "month": "1986-11",
+      "ipca": 5.45,
+      "selic": 2.37,
+      "legal": null
+    },
+    {
+      "month": "1986-12",
+      "ipca": 11.65,
+      "selic": 5.47,
+      "legal": null
+    },
+    {
+      "month": "1987-01",
+      "ipca": 13.21,
+      "selic": 11.0,
+      "legal": null
+    },
+    {
+      "month": "1987-02",
+      "ipca": 12.64,
+      "selic": 19.61,
+      "legal": null
+    },
+    {
+      "month": "1987-03",
+      "ipca": 16.37,
+      "selic": 11.95,
+      "legal": null
+    },
+    {
+      "month": "1987-04",
+      "ipca": 19.1,
+      "selic": 15.3,
+      "legal": null
+    },
+    {
+      "month": "1987-05",
+      "ipca": 21.45,
+      "selic": 24.63,
+      "legal": null
+    },
+    {
+      "month": "1987-06",
+      "ipca": 19.71,
+      "selic": 18.02,
+      "legal": null
+    },
+    {
+      "month": "1987-07",
+      "ipca": 9.21,
+      "selic": 8.91,
+      "legal": null
+    },
+    {
+      "month": "1987-08",
+      "ipca": 4.87,
+      "selic": 8.09,
+      "legal": null
+    },
+    {
+      "month": "1987-09",
+      "ipca": 7.78,
+      "selic": 7.99,
+      "legal": null
+    },
+    {
+      "month": "1987-10",
+      "ipca": 11.22,
+      "selic": 9.45,
+      "legal": null
+    },
+    {
+      "month": "1987-11",
+      "ipca": 15.08,
+      "selic": 12.92,
+      "legal": null
+    },
+    {
+      "month": "1987-12",
+      "ipca": 14.15,
+      "selic": 14.38,
+      "legal": null
+    },
+    {
+      "month": "1988-01",
+      "ipca": 18.89,
+      "selic": 16.78,
+      "legal": null
+    },
+    {
+      "month": "1988-02",
+      "ipca": 15.7,
+      "selic": 18.35,
+      "legal": null
+    },
+    {
+      "month": "1988-03",
+      "ipca": 17.6,
+      "selic": 16.59,
+      "legal": null
+    },
+    {
+      "month": "1988-04",
+      "ipca": 19.29,
+      "selic": 20.25,
+      "legal": null
+    },
+    {
+      "month": "1988-05",
+      "ipca": 17.42,
+      "selic": 18.65,
+      "legal": null
+    },
+    {
+      "month": "1988-06",
+      "ipca": 22.0,
+      "selic": 20.17,
+      "legal": null
+    },
+    {
+      "month": "1988-07",
+      "ipca": 21.91,
+      "selic": 24.69,
+      "legal": null
+    },
+    {
+      "month": "1988-08",
+      "ipca": 21.59,
+      "selic": 22.63,
+      "legal": null
+    },
+    {
+      "month": "1988-09",
+      "ipca": 27.45,
+      "selic": 26.25,
+      "legal": null
+    },
+    {
+      "month": "1988-10",
+      "ipca": 25.62,
+      "selic": 29.79,
+      "legal": null
+    },
+    {
+      "month": "1988-11",
+      "ipca": 27.94,
+      "selic": 28.41,
+      "legal": null
+    },
+    {
+      "month": "1988-12",
+      "ipca": 28.7,
+      "selic": 30.24,
+      "legal": null
+    },
+    {
+      "month": "1989-01",
+      "ipca": 37.49,
+      "selic": 22.97,
+      "legal": null
+    },
+    {
+      "month": "1989-02",
+      "ipca": 16.78,
+      "selic": 18.95,
+      "legal": null
+    },
+    {
+      "month": "1989-03",
+      "ipca": 6.82,
+      "selic": 20.41,
+      "legal": null
+    },
+    {
+      "month": "1989-04",
+      "ipca": 8.33,
+      "selic": 11.52,
+      "legal": null
+    },
+    {
+      "month": "1989-05",
+      "ipca": 17.92,
+      "selic": 11.43,
+      "legal": null
+    },
+    {
+      "month": "1989-06",
+      "ipca": 28.65,
+      "selic": 27.29,
+      "legal": null
+    },
+    {
+      "month": "1989-07",
+      "ipca": 27.74,
+      "selic": 33.15,
+      "legal": null
+    },
+    {
+      "month": "1989-08",
+      "ipca": 33.71,
+      "selic": 35.49,
+      "legal": null
+    },
+    {
+      "month": "1989-09",
+      "ipca": 37.56,
+      "selic": 38.58,
+      "legal": null
+    },
+    {
+      "month": "1989-10",
+      "ipca": 39.77,
+      "selic": 47.7,
+      "legal": null
+    },
+    {
+      "month": "1989-11",
+      "ipca": 47.82,
+      "selic": 48.41,
+      "legal": null
+    },
+    {
+      "month": "1989-12",
+      "ipca": 51.5,
+      "selic": 64.21,
+      "legal": null
+    },
+    {
+      "month": "1990-01",
+      "ipca": 67.55,
+      "selic": 67.6,
+      "legal": null
+    },
+    {
+      "month": "1990-02",
+      "ipca": 75.73,
+      "selic": 82.04,
+      "legal": null
+    },
+    {
+      "month": "1990-03",
+      "ipca": 82.39,
+      "selic": 36.76,
+      "legal": null
+    },
+    {
+      "month": "1990-04",
+      "ipca": 15.52,
+      "selic": 4.23,
+      "legal": null
+    },
+    {
+      "month": "1990-05",
+      "ipca": 7.59,
+      "selic": 5.69,
+      "legal": null
+    },
+    {
+      "month": "1990-06",
+      "ipca": 11.75,
+      "selic": 8.73,
+      "legal": null
+    },
+    {
+      "month": "1990-07",
+      "ipca": 12.92,
+      "selic": 13.79,
+      "legal": null
+    },
+    {
+      "month": "1990-08",
+      "ipca": 12.88,
+      "selic": 11.53,
+      "legal": null
+    },
+    {
+      "month": "1990-09",
+      "ipca": 14.41,
+      "selic": 15.21,
+      "legal": null
+    },
+    {
+      "month": "1990-10",
+      "ipca": 14.36,
+      "selic": 16.49,
+      "legal": null
+    },
+    {
+      "month": "1990-11",
+      "ipca": 16.81,
+      "selic": 19.83,
+      "legal": null
+    },
+    {
+      "month": "1990-12",
+      "ipca": 18.44,
+      "selic": 22.86,
+      "legal": null
+    },
+    {
+      "month": "1991-01",
+      "ipca": 20.75,
+      "selic": 21.02,
+      "legal": null
+    },
+    {
+      "month": "1991-02",
+      "ipca": 20.72,
+      "selic": 6.85,
+      "legal": null
+    },
+    {
+      "month": "1991-03",
+      "ipca": 11.92,
+      "selic": 8.99,
+      "legal": null
+    },
+    {
+      "month": "1991-04",
+      "ipca": 4.99,
+      "selic": 9.67,
+      "legal": null
+    },
+    {
+      "month": "1991-05",
+      "ipca": 7.43,
+      "selic": 9.56,
+      "legal": null
+    },
+    {
+      "month": "1991-06",
+      "ipca": 11.19,
+      "selic": 10.32,
+      "legal": null
+    },
+    {
+      "month": "1991-07",
+      "ipca": 12.41,
+      "selic": 12.39,
+      "legal": null
+    },
+    {
+      "month": "1991-08",
+      "ipca": 15.63,
+      "selic": 15.75,
+      "legal": null
+    },
+    {
+      "month": "1991-09",
+      "ipca": 15.63,
+      "selic": 19.78,
+      "legal": null
+    },
+    {
+      "month": "1991-10",
+      "ipca": 20.23,
+      "selic": 25.95,
+      "legal": null
+    },
+    {
+      "month": "1991-11",
+      "ipca": 25.21,
+      "selic": 32.43,
+      "legal": null
+    },
+    {
+      "month": "1991-12",
+      "ipca": 23.71,
+      "selic": 31.17,
+      "legal": null
+    },
+    {
+      "month": "1992-01",
+      "ipca": 25.94,
+      "selic": 29.06,
+      "legal": null
+    },
+    {
+      "month": "1992-02",
+      "ipca": 24.32,
+      "selic": 28.76,
+      "legal": null
+    },
+    {
+      "month": "1992-03",
+      "ipca": 21.4,
+      "selic": 26.86,
+      "legal": null
+    },
+    {
+      "month": "1992-04",
+      "ipca": 19.93,
+      "selic": 23.92,
+      "legal": null
+    },
+    {
+      "month": "1992-05",
+      "ipca": 24.86,
+      "selic": 23.0,
+      "legal": null
+    },
+    {
+      "month": "1992-06",
+      "ipca": 20.21,
+      "selic": 24.28,
+      "legal": null
+    },
+    {
+      "month": "1992-07",
+      "ipca": 21.83,
+      "selic": 26.21,
+      "legal": null
+    },
+    {
+      "month": "1992-08",
+      "ipca": 22.14,
+      "selic": 25.65,
+      "legal": null
+    },
+    {
+      "month": "1992-09",
+      "ipca": 24.63,
+      "selic": 27.66,
+      "legal": null
+    },
+    {
+      "month": "1992-10",
+      "ipca": 25.24,
+      "selic": 28.18,
+      "legal": null
+    },
+    {
+      "month": "1992-11",
+      "ipca": 22.49,
+      "selic": 26.4,
+      "legal": null
+    },
+    {
+      "month": "1992-12",
+      "ipca": 25.24,
+      "selic": 25.92,
+      "legal": null
+    },
+    {
+      "month": "1993-01",
+      "ipca": 30.35,
+      "selic": 28.52,
+      "legal": null
+    },
+    {
+      "month": "1993-02",
+      "ipca": 24.98,
+      "selic": 28.9,
+      "legal": null
+    },
+    {
+      "month": "1993-03",
+      "ipca": 27.26,
+      "selic": 28.36,
+      "legal": null
+    },
+    {
+      "month": "1993-04",
+      "ipca": 27.75,
+      "selic": 30.53,
+      "legal": null
+    },
+    {
+      "month": "1993-05",
+      "ipca": 27.69,
+      "selic": 30.9,
+      "legal": null
+    },
+    {
+      "month": "1993-06",
+      "ipca": 30.07,
+      "selic": 31.91,
+      "legal": null
+    },
+    {
+      "month": "1993-07",
+      "ipca": 30.72,
+      "selic": 32.73,
+      "legal": null
+    },
+    {
+      "month": "1993-08",
+      "ipca": 32.96,
+      "selic": 34.64,
+      "legal": null
+    },
+    {
+      "month": "1993-09",
+      "ipca": 35.69,
+      "selic": 37.23,
+      "legal": null
+    },
+    {
+      "month": "1993-10",
+      "ipca": 33.92,
+      "selic": 38.4,
+      "legal": null
+    },
+    {
+      "month": "1993-11",
+      "ipca": 35.56,
+      "selic": 38.38,
+      "legal": null
+    },
+    {
+      "month": "1993-12",
+      "ipca": 36.84,
+      "selic": 40.38,
+      "legal": null
+    },
+    {
+      "month": "1994-01",
+      "ipca": 41.31,
+      "selic": 42.76,
+      "legal": null
+    },
+    {
+      "month": "1994-02",
+      "ipca": 40.27,
+      "selic": 41.99,
+      "legal": null
+    },
+    {
+      "month": "1994-03",
+      "ipca": 42.75,
+      "selic": 46.42,
+      "legal": null
+    },
+    {
+      "month": "1994-04",
+      "ipca": 42.68,
+      "selic": 46.49,
+      "legal": null
+    },
+    {
+      "month": "1994-05",
+      "ipca": 44.03,
+      "selic": 47.95,
+      "legal": null
+    },
+    {
+      "month": "1994-06",
+      "ipca": 47.43,
+      "selic": 50.62,
+      "legal": null
+    },
+    {
+      "month": "1994-07",
+      "ipca": 6.84,
+      "selic": 6.87,
+      "legal": null
+    },
+    {
+      "month": "1994-08",
+      "ipca": 1.86,
+      "selic": 4.17,
+      "legal": null
+    },
+    {
+      "month": "1994-09",
+      "ipca": 1.53,
+      "selic": 3.83,
+      "legal": null
+    },
+    {
+      "month": "1994-10",
+      "ipca": 2.62,
+      "selic": 3.62,
+      "legal": null
+    },
+    {
+      "month": "1994-11",
+      "ipca": 2.81,
+      "selic": 4.07,
+      "legal": null
+    },
+    {
+      "month": "1994-12",
+      "ipca": 1.71,
+      "selic": 3.8,
+      "legal": null
+    },
+    {
+      "month": "1995-01",
+      "ipca": 1.7,
+      "selic": 3.37,
+      "legal": null
+    },
+    {
+      "month": "1995-02",
+      "ipca": 1.02,
+      "selic": 3.25,
+      "legal": null
+    },
+    {
+      "month": "1995-03",
+      "ipca": 1.55,
+      "selic": 4.26,
+      "legal": null
+    },
+    {
+      "month": "1995-04",
+      "ipca": 2.43,
+      "selic": 4.26,
+      "legal": null
+    },
+    {
+      "month": "1995-05",
+      "ipca": 2.67,
+      "selic": 4.25,
+      "legal": null
+    },
+    {
+      "month": "1995-06",
+      "ipca": 2.26,
+      "selic": 4.04,
+      "legal": null
+    },
+    {
+      "month": "1995-07",
+      "ipca": 2.36,
+      "selic": 4.02,
+      "legal": null
+    },
+    {
+      "month": "1995-08",
+      "ipca": 0.99,
+      "selic": 3.84,
+      "legal": null
+    },
+    {
+      "month": "1995-09",
+      "ipca": 0.99,
+      "selic": 3.32,
+      "legal": null
+    },
+    {
+      "month": "1995-10",
+      "ipca": 1.41,
+      "selic": 3.09,
+      "legal": null
+    },
+    {
+      "month": "1995-11",
+      "ipca": 1.47,
+      "selic": 2.88,
+      "legal": null
+    },
+    {
+      "month": "1995-12",
+      "ipca": 1.56,
+      "selic": 2.78,
+      "legal": null
+    },
+    {
+      "month": "1996-01",
+      "ipca": 1.34,
+      "selic": 2.58,
+      "legal": null
+    },
+    {
+      "month": "1996-02",
+      "ipca": 1.03,
+      "selic": 2.35,
+      "legal": null
+    },
+    {
+      "month": "1996-03",
+      "ipca": 0.35,
+      "selic": 2.22,
+      "legal": null
+    },
+    {
+      "month": "1996-04",
+      "ipca": 1.26,
+      "selic": 2.07,
+      "legal": null
+    },
+    {
+      "month": "1996-05",
+      "ipca": 1.22,
+      "selic": 2.01,
+      "legal": null
+    },
+    {
+      "month": "1996-06",
+      "ipca": 1.19,
+      "selic": 1.98,
+      "legal": null
+    },
+    {
+      "month": "1996-07",
+      "ipca": 1.11,
+      "selic": 1.93,
+      "legal": null
+    },
+    {
+      "month": "1996-08",
+      "ipca": 0.44,
+      "selic": 1.97,
+      "legal": null
+    },
+    {
+      "month": "1996-09",
+      "ipca": 0.15,
+      "selic": 1.9,
+      "legal": null
+    },
+    {
+      "month": "1996-10",
+      "ipca": 0.3,
+      "selic": 1.86,
+      "legal": null
+    },
+    {
+      "month": "1996-11",
+      "ipca": 0.32,
+      "selic": 1.8,
+      "legal": null
+    },
+    {
+      "month": "1996-12",
+      "ipca": 0.47,
+      "selic": 1.8,
+      "legal": null
+    },
+    {
+      "month": "1997-01",
+      "ipca": 1.18,
+      "selic": 1.73,
+      "legal": null
+    },
+    {
+      "month": "1997-02",
+      "ipca": 0.5,
+      "selic": 1.67,
+      "legal": null
+    },
+    {
+      "month": "1997-03",
+      "ipca": 0.51,
+      "selic": 1.64,
+      "legal": null
+    },
+    {
+      "month": "1997-04",
+      "ipca": 0.88,
+      "selic": 1.66,
+      "legal": null
+    },
+    {
+      "month": "1997-05",
+      "ipca": 0.41,
+      "selic": 1.58,
+      "legal": null
+    },
+    {
+      "month": "1997-06",
+      "ipca": 0.54,
+      "selic": 1.61,
+      "legal": null
+    },
+    {
+      "month": "1997-07",
+      "ipca": 0.22,
+      "selic": 1.6,
+      "legal": null
+    },
+    {
+      "month": "1997-08",
+      "ipca": -0.02,
+      "selic": 1.59,
+      "legal": null
+    },
+    {
+      "month": "1997-09",
+      "ipca": 0.06,
+      "selic": 1.59,
+      "legal": null
+    },
+    {
+      "month": "1997-10",
+      "ipca": 0.23,
+      "selic": 1.67,
+      "legal": null
+    },
+    {
+      "month": "1997-11",
+      "ipca": 0.17,
+      "selic": 3.04,
+      "legal": null
+    },
+    {
+      "month": "1997-12",
+      "ipca": 0.43,
+      "selic": 2.97,
+      "legal": null
+    },
+    {
+      "month": "1998-01",
+      "ipca": 0.71,
+      "selic": 2.67,
+      "legal": null
+    },
+    {
+      "month": "1998-02",
+      "ipca": 0.46,
+      "selic": 2.13,
+      "legal": null
+    },
+    {
+      "month": "1998-03",
+      "ipca": 0.34,
+      "selic": 2.2,
+      "legal": null
+    },
+    {
+      "month": "1998-04",
+      "ipca": 0.24,
+      "selic": 1.71,
+      "legal": null
+    },
+    {
+      "month": "1998-05",
+      "ipca": 0.5,
+      "selic": 1.63,
+      "legal": null
+    },
+    {
+      "month": "1998-06",
+      "ipca": 0.02,
+      "selic": 1.6,
+      "legal": null
+    },
+    {
+      "month": "1998-07",
+      "ipca": -0.12,
+      "selic": 1.7,
+      "legal": null
+    },
+    {
+      "month": "1998-08",
+      "ipca": -0.51,
+      "selic": 1.48,
+      "legal": null
+    },
+    {
+      "month": "1998-09",
+      "ipca": -0.22,
+      "selic": 2.49,
+      "legal": null
+    },
+    {
+      "month": "1998-10",
+      "ipca": 0.02,
+      "selic": 2.94,
+      "legal": null
+    },
+    {
+      "month": "1998-11",
+      "ipca": -0.12,
+      "selic": 2.63,
+      "legal": null
+    },
+    {
+      "month": "1998-12",
+      "ipca": 0.33,
+      "selic": 2.4,
+      "legal": null
+    },
+    {
+      "month": "1999-01",
+      "ipca": 0.7,
+      "selic": 2.18,
+      "legal": null
+    },
+    {
+      "month": "1999-02",
+      "ipca": 1.05,
+      "selic": 2.38,
+      "legal": null
+    },
+    {
+      "month": "1999-03",
+      "ipca": 1.1,
+      "selic": 3.33,
+      "legal": null
+    },
+    {
+      "month": "1999-04",
+      "ipca": 0.56,
+      "selic": 2.35,
+      "legal": null
+    },
+    {
+      "month": "1999-05",
+      "ipca": 0.3,
+      "selic": 2.02,
+      "legal": null
+    },
+    {
+      "month": "1999-06",
+      "ipca": 0.19,
+      "selic": 1.67,
+      "legal": null
+    },
+    {
+      "month": "1999-07",
+      "ipca": 1.09,
+      "selic": 1.66,
+      "legal": null
+    },
+    {
+      "month": "1999-08",
+      "ipca": 0.56,
+      "selic": 1.57,
+      "legal": null
+    },
+    {
+      "month": "1999-09",
+      "ipca": 0.31,
+      "selic": 1.49,
+      "legal": null
+    },
+    {
+      "month": "1999-10",
+      "ipca": 1.19,
+      "selic": 1.38,
+      "legal": null
+    },
+    {
+      "month": "1999-11",
+      "ipca": 0.95,
+      "selic": 1.39,
+      "legal": null
+    },
+    {
+      "month": "1999-12",
+      "ipca": 0.6,
+      "selic": 1.6,
+      "legal": null
+    },
+    {
+      "month": "2000-01",
+      "ipca": 0.62,
+      "selic": 1.46,
+      "legal": null
+    },
+    {
+      "month": "2000-02",
+      "ipca": 0.13,
+      "selic": 1.45,
+      "legal": null
+    },
+    {
+      "month": "2000-03",
+      "ipca": 0.22,
+      "selic": 1.45,
+      "legal": null
+    },
+    {
+      "month": "2000-04",
+      "ipca": 0.42,
+      "selic": 1.3,
+      "legal": null
+    },
+    {
+      "month": "2000-05",
+      "ipca": 0.01,
+      "selic": 1.49,
+      "legal": null
+    },
+    {
+      "month": "2000-06",
+      "ipca": 0.23,
+      "selic": 1.39,
+      "legal": null
+    },
+    {
+      "month": "2000-07",
+      "ipca": 1.61,
+      "selic": 1.31,
+      "legal": null
+    },
+    {
+      "month": "2000-08",
+      "ipca": 1.31,
+      "selic": 1.41,
+      "legal": null
+    },
+    {
+      "month": "2000-09",
+      "ipca": 0.23,
+      "selic": 1.22,
+      "legal": null
+    },
+    {
+      "month": "2000-10",
+      "ipca": 0.14,
+      "selic": 1.29,
+      "legal": null
+    },
+    {
+      "month": "2000-11",
+      "ipca": 0.32,
+      "selic": 1.22,
+      "legal": null
+    },
+    {
+      "month": "2000-12",
+      "ipca": 0.59,
+      "selic": 1.2,
+      "legal": null
+    },
+    {
+      "month": "2001-01",
+      "ipca": 0.57,
+      "selic": 1.27,
+      "legal": null
+    },
+    {
+      "month": "2001-02",
+      "ipca": 0.46,
+      "selic": 1.02,
+      "legal": null
+    },
+    {
+      "month": "2001-03",
+      "ipca": 0.38,
+      "selic": 1.26,
+      "legal": null
+    },
+    {
+      "month": "2001-04",
+      "ipca": 0.58,
+      "selic": 1.19,
+      "legal": null
+    },
+    {
+      "month": "2001-05",
+      "ipca": 0.41,
+      "selic": 1.34,
+      "legal": null
+    },
+    {
+      "month": "2001-06",
+      "ipca": 0.52,
+      "selic": 1.27,
+      "legal": null
+    },
+    {
+      "month": "2001-07",
+      "ipca": 1.33,
+      "selic": 1.5,
+      "legal": null
+    },
+    {
+      "month": "2001-08",
+      "ipca": 0.7,
+      "selic": 1.6,
+      "legal": null
+    },
+    {
+      "month": "2001-09",
+      "ipca": 0.28,
+      "selic": 1.32,
+      "legal": null
+    },
+    {
+      "month": "2001-10",
+      "ipca": 0.83,
+      "selic": 1.53,
+      "legal": null
+    },
+    {
+      "month": "2001-11",
+      "ipca": 0.71,
+      "selic": 1.39,
+      "legal": null
+    },
+    {
+      "month": "2001-12",
+      "ipca": 0.65,
+      "selic": 1.39,
+      "legal": null
+    },
+    {
+      "month": "2002-01",
+      "ipca": 0.52,
+      "selic": 1.53,
+      "legal": null
+    },
+    {
+      "month": "2002-02",
+      "ipca": 0.36,
+      "selic": 1.25,
+      "legal": null
+    },
+    {
+      "month": "2002-03",
+      "ipca": 0.6,
+      "selic": 1.37,
+      "legal": null
+    },
+    {
+      "month": "2002-04",
+      "ipca": 0.8,
+      "selic": 1.48,
+      "legal": null
+    },
+    {
+      "month": "2002-05",
+      "ipca": 0.21,
+      "selic": 1.41,
+      "legal": null
+    },
+    {
+      "month": "2002-06",
+      "ipca": 0.42,
+      "selic": 1.33,
+      "legal": null
+    },
+    {
+      "month": "2002-07",
+      "ipca": 1.19,
+      "selic": 1.54,
+      "legal": null
+    },
+    {
+      "month": "2002-08",
+      "ipca": 0.65,
+      "selic": 1.44,
+      "legal": null
+    },
+    {
+      "month": "2002-09",
+      "ipca": 0.72,
+      "selic": 1.38,
+      "legal": null
+    },
+    {
+      "month": "2002-10",
+      "ipca": 1.31,
+      "selic": 1.65,
+      "legal": null
+    },
+    {
+      "month": "2002-11",
+      "ipca": 3.02,
+      "selic": 1.54,
+      "legal": null
+    },
+    {
+      "month": "2002-12",
+      "ipca": 2.1,
+      "selic": 1.74,
+      "legal": null
+    },
+    {
+      "month": "2003-01",
+      "ipca": 2.25,
+      "selic": 1.97,
+      "legal": null
+    },
+    {
+      "month": "2003-02",
+      "ipca": 1.57,
+      "selic": 1.83,
+      "legal": null
+    },
+    {
+      "month": "2003-03",
+      "ipca": 1.23,
+      "selic": 1.78,
+      "legal": null
+    },
+    {
+      "month": "2003-04",
+      "ipca": 0.97,
+      "selic": 1.87,
+      "legal": null
+    },
+    {
+      "month": "2003-05",
+      "ipca": 0.61,
+      "selic": 1.97,
+      "legal": null
+    },
+    {
+      "month": "2003-06",
+      "ipca": -0.15,
+      "selic": 1.86,
+      "legal": null
+    },
+    {
+      "month": "2003-07",
+      "ipca": 0.2,
+      "selic": 2.08,
+      "legal": null
+    },
+    {
+      "month": "2003-08",
+      "ipca": 0.34,
+      "selic": 1.77,
+      "legal": null
+    },
+    {
+      "month": "2003-09",
+      "ipca": 0.78,
+      "selic": 1.68,
+      "legal": null
+    },
+    {
+      "month": "2003-10",
+      "ipca": 0.29,
+      "selic": 1.64,
+      "legal": null
+    },
+    {
+      "month": "2003-11",
+      "ipca": 0.34,
+      "selic": 1.34,
+      "legal": null
+    },
+    {
+      "month": "2003-12",
+      "ipca": 0.52,
+      "selic": 1.37,
+      "legal": null
+    },
+    {
+      "month": "2004-01",
+      "ipca": 0.76,
+      "selic": 1.27,
+      "legal": null
+    },
+    {
+      "month": "2004-02",
+      "ipca": 0.61,
+      "selic": 1.08,
+      "legal": null
+    },
+    {
+      "month": "2004-03",
+      "ipca": 0.47,
+      "selic": 1.38,
+      "legal": null
+    },
+    {
+      "month": "2004-04",
+      "ipca": 0.37,
+      "selic": 1.18,
+      "legal": null
+    },
+    {
+      "month": "2004-05",
+      "ipca": 0.51,
+      "selic": 1.23,
+      "legal": null
+    },
+    {
+      "month": "2004-06",
+      "ipca": 0.71,
+      "selic": 1.23,
+      "legal": null
+    },
+    {
+      "month": "2004-07",
+      "ipca": 0.91,
+      "selic": 1.29,
+      "legal": null
+    },
+    {
+      "month": "2004-08",
+      "ipca": 0.69,
+      "selic": 1.29,
+      "legal": null
+    },
+    {
+      "month": "2004-09",
+      "ipca": 0.33,
+      "selic": 1.25,
+      "legal": null
+    },
+    {
+      "month": "2004-10",
+      "ipca": 0.44,
+      "selic": 1.21,
+      "legal": null
+    },
+    {
+      "month": "2004-11",
+      "ipca": 0.69,
+      "selic": 1.25,
+      "legal": null
+    },
+    {
+      "month": "2004-12",
+      "ipca": 0.86,
+      "selic": 1.48,
+      "legal": null
+    },
+    {
+      "month": "2005-01",
+      "ipca": 0.58,
+      "selic": 1.38,
+      "legal": null
+    },
+    {
+      "month": "2005-02",
+      "ipca": 0.59,
+      "selic": 1.22,
+      "legal": null
+    },
+    {
+      "month": "2005-03",
+      "ipca": 0.61,
+      "selic": 1.53,
+      "legal": null
+    },
+    {
+      "month": "2005-04",
+      "ipca": 0.87,
+      "selic": 1.41,
+      "legal": null
+    },
+    {
+      "month": "2005-05",
+      "ipca": 0.49,
+      "selic": 1.5,
+      "legal": null
+    },
+    {
+      "month": "2005-06",
+      "ipca": -0.02,
+      "selic": 1.59,
+      "legal": null
+    },
+    {
+      "month": "2005-07",
+      "ipca": 0.25,
+      "selic": 1.51,
+      "legal": null
+    },
+    {
+      "month": "2005-08",
+      "ipca": 0.17,
+      "selic": 1.66,
+      "legal": null
+    },
+    {
+      "month": "2005-09",
+      "ipca": 0.35,
+      "selic": 1.5,
+      "legal": null
+    },
+    {
+      "month": "2005-10",
+      "ipca": 0.75,
+      "selic": 1.41,
+      "legal": null
+    },
+    {
+      "month": "2005-11",
+      "ipca": 0.55,
+      "selic": 1.38,
+      "legal": null
+    },
+    {
+      "month": "2005-12",
+      "ipca": 0.36,
+      "selic": 1.47,
+      "legal": null
+    },
+    {
+      "month": "2006-01",
+      "ipca": 0.59,
+      "selic": 1.43,
+      "legal": null
+    },
+    {
+      "month": "2006-02",
+      "ipca": 0.41,
+      "selic": 1.15,
+      "legal": null
+    },
+    {
+      "month": "2006-03",
+      "ipca": 0.43,
+      "selic": 1.42,
+      "legal": null
+    },
+    {
+      "month": "2006-04",
+      "ipca": 0.21,
+      "selic": 1.08,
+      "legal": null
+    },
+    {
+      "month": "2006-05",
+      "ipca": 0.1,
+      "selic": 1.28,
+      "legal": null
+    },
+    {
+      "month": "2006-06",
+      "ipca": -0.21,
+      "selic": 1.18,
+      "legal": null
+    },
+    {
+      "month": "2006-07",
+      "ipca": 0.19,
+      "selic": 1.17,
+      "legal": null
+    },
+    {
+      "month": "2006-08",
+      "ipca": 0.05,
+      "selic": 1.26,
+      "legal": null
+    },
+    {
+      "month": "2006-09",
+      "ipca": 0.21,
+      "selic": 1.06,
+      "legal": null
+    },
+    {
+      "month": "2006-10",
+      "ipca": 0.33,
+      "selic": 1.09,
+      "legal": null
+    },
+    {
+      "month": "2006-11",
+      "ipca": 0.31,
+      "selic": 1.02,
+      "legal": null
+    },
+    {
+      "month": "2006-12",
+      "ipca": 0.48,
+      "selic": 0.99,
+      "legal": null
+    },
+    {
+      "month": "2007-01",
+      "ipca": 0.44,
+      "selic": 1.08,
+      "legal": null
+    },
+    {
+      "month": "2007-02",
+      "ipca": 0.44,
+      "selic": 0.87,
+      "legal": null
+    },
+    {
+      "month": "2007-03",
+      "ipca": 0.37,
+      "selic": 1.05,
+      "legal": null
+    },
+    {
+      "month": "2007-04",
+      "ipca": 0.25,
+      "selic": 0.94,
+      "legal": null
+    },
+    {
+      "month": "2007-05",
+      "ipca": 0.28,
+      "selic": 1.03,
+      "legal": null
+    },
+    {
+      "month": "2007-06",
+      "ipca": 0.28,
+      "selic": 0.91,
+      "legal": null
+    },
+    {
+      "month": "2007-07",
+      "ipca": 0.24,
+      "selic": 0.97,
+      "legal": null
+    },
+    {
+      "month": "2007-08",
+      "ipca": 0.47,
+      "selic": 0.99,
+      "legal": null
+    },
+    {
+      "month": "2007-09",
+      "ipca": 0.18,
+      "selic": 0.8,
+      "legal": null
+    },
+    {
+      "month": "2007-10",
+      "ipca": 0.3,
+      "selic": 0.93,
+      "legal": null
+    },
+    {
+      "month": "2007-11",
+      "ipca": 0.38,
+      "selic": 0.84,
+      "legal": null
+    },
+    {
+      "month": "2007-12",
+      "ipca": 0.74,
+      "selic": 0.84,
+      "legal": null
+    },
+    {
+      "month": "2008-01",
+      "ipca": 0.54,
+      "selic": 0.93,
+      "legal": null
+    },
+    {
+      "month": "2008-02",
+      "ipca": 0.49,
+      "selic": 0.8,
+      "legal": null
+    },
+    {
+      "month": "2008-03",
+      "ipca": 0.48,
+      "selic": 0.84,
+      "legal": null
+    },
+    {
+      "month": "2008-04",
+      "ipca": 0.55,
+      "selic": 0.9,
+      "legal": null
+    },
+    {
+      "month": "2008-05",
+      "ipca": 0.79,
+      "selic": 0.88,
+      "legal": null
+    },
+    {
+      "month": "2008-06",
+      "ipca": 0.74,
+      "selic": 0.96,
+      "legal": null
+    },
+    {
+      "month": "2008-07",
+      "ipca": 0.53,
+      "selic": 1.07,
+      "legal": null
+    },
+    {
+      "month": "2008-08",
+      "ipca": 0.28,
+      "selic": 1.02,
+      "legal": null
+    },
+    {
+      "month": "2008-09",
+      "ipca": 0.26,
+      "selic": 1.1,
+      "legal": null
+    },
+    {
+      "month": "2008-10",
+      "ipca": 0.45,
+      "selic": 1.18,
+      "legal": null
+    },
+    {
+      "month": "2008-11",
+      "ipca": 0.36,
+      "selic": 1.02,
+      "legal": null
+    },
+    {
+      "month": "2008-12",
+      "ipca": 0.28,
+      "selic": 1.12,
+      "legal": null
+    },
+    {
+      "month": "2009-01",
+      "ipca": 0.48,
+      "selic": 1.05,
+      "legal": null
+    },
+    {
+      "month": "2009-02",
+      "ipca": 0.55,
+      "selic": 0.86,
+      "legal": null
+    },
+    {
+      "month": "2009-03",
+      "ipca": 0.2,
+      "selic": 0.97,
+      "legal": null
+    },
+    {
+      "month": "2009-04",
+      "ipca": 0.48,
+      "selic": 0.84,
+      "legal": null
+    },
+    {
+      "month": "2009-05",
+      "ipca": 0.47,
+      "selic": 0.77,
+      "legal": null
+    },
+    {
+      "month": "2009-06",
+      "ipca": 0.36,
+      "selic": 0.76,
+      "legal": null
+    },
+    {
+      "month": "2009-07",
+      "ipca": 0.24,
+      "selic": 0.79,
+      "legal": null
+    },
+    {
+      "month": "2009-08",
+      "ipca": 0.15,
+      "selic": 0.69,
+      "legal": null
+    },
+    {
+      "month": "2009-09",
+      "ipca": 0.24,
+      "selic": 0.69,
+      "legal": null
+    },
+    {
+      "month": "2009-10",
+      "ipca": 0.28,
+      "selic": 0.69,
+      "legal": null
+    },
+    {
+      "month": "2009-11",
+      "ipca": 0.41,
+      "selic": 0.66,
+      "legal": null
+    },
+    {
+      "month": "2009-12",
+      "ipca": 0.37,
+      "selic": 0.73,
+      "legal": null
+    },
+    {
+      "month": "2010-01",
+      "ipca": 0.75,
+      "selic": 0.66,
+      "legal": null
+    },
+    {
+      "month": "2010-02",
+      "ipca": 0.78,
+      "selic": 0.59,
+      "legal": null
+    },
+    {
+      "month": "2010-03",
+      "ipca": 0.52,
+      "selic": 0.76,
+      "legal": null
+    },
+    {
+      "month": "2010-04",
+      "ipca": 0.57,
+      "selic": 0.67,
+      "legal": null
+    },
+    {
+      "month": "2010-05",
+      "ipca": 0.43,
+      "selic": 0.75,
+      "legal": null
+    },
+    {
+      "month": "2010-06",
+      "ipca": 0.0,
+      "selic": 0.79,
+      "legal": null
+    },
+    {
+      "month": "2010-07",
+      "ipca": 0.01,
+      "selic": 0.86,
+      "legal": null
+    },
+    {
+      "month": "2010-08",
+      "ipca": 0.04,
+      "selic": 0.89,
+      "legal": null
+    },
+    {
+      "month": "2010-09",
+      "ipca": 0.45,
+      "selic": 0.85,
+      "legal": null
+    },
+    {
+      "month": "2010-10",
+      "ipca": 0.75,
+      "selic": 0.81,
+      "legal": null
+    },
+    {
+      "month": "2010-11",
+      "ipca": 0.83,
+      "selic": 0.81,
+      "legal": null
+    },
+    {
+      "month": "2010-12",
+      "ipca": 0.63,
+      "selic": 0.93,
+      "legal": null
+    },
+    {
+      "month": "2011-01",
+      "ipca": 0.83,
+      "selic": 0.86,
+      "legal": null
+    },
+    {
+      "month": "2011-02",
+      "ipca": 0.8,
+      "selic": 0.84,
+      "legal": null
+    },
+    {
+      "month": "2011-03",
+      "ipca": 0.79,
+      "selic": 0.92,
+      "legal": null
+    },
+    {
+      "month": "2011-04",
+      "ipca": 0.77,
+      "selic": 0.84,
+      "legal": null
+    },
+    {
+      "month": "2011-05",
+      "ipca": 0.47,
+      "selic": 0.99,
+      "legal": null
+    },
+    {
+      "month": "2011-06",
+      "ipca": 0.15,
+      "selic": 0.96,
+      "legal": null
+    },
+    {
+      "month": "2011-07",
+      "ipca": 0.16,
+      "selic": 0.97,
+      "legal": null
+    },
+    {
+      "month": "2011-08",
+      "ipca": 0.37,
+      "selic": 1.07,
+      "legal": null
+    },
+    {
+      "month": "2011-09",
+      "ipca": 0.53,
+      "selic": 0.94,
+      "legal": null
+    },
+    {
+      "month": "2011-10",
+      "ipca": 0.43,
+      "selic": 0.88,
+      "legal": null
+    },
+    {
+      "month": "2011-11",
+      "ipca": 0.52,
+      "selic": 0.86,
+      "legal": null
+    },
+    {
+      "month": "2011-12",
+      "ipca": 0.5,
+      "selic": 0.91,
+      "legal": null
+    },
+    {
+      "month": "2012-01",
+      "ipca": 0.56,
+      "selic": 0.89,
+      "legal": null
+    },
+    {
+      "month": "2012-02",
+      "ipca": 0.45,
+      "selic": 0.75,
+      "legal": null
+    },
+    {
+      "month": "2012-03",
+      "ipca": 0.21,
+      "selic": 0.82,
+      "legal": null
+    },
+    {
+      "month": "2012-04",
+      "ipca": 0.64,
+      "selic": 0.71,
+      "legal": null
+    },
+    {
+      "month": "2012-05",
+      "ipca": 0.36,
+      "selic": 0.74,
+      "legal": null
+    },
+    {
+      "month": "2012-06",
+      "ipca": 0.08,
+      "selic": 0.64,
+      "legal": null
+    },
+    {
+      "month": "2012-07",
+      "ipca": 0.43,
+      "selic": 0.68,
+      "legal": null
+    },
+    {
+      "month": "2012-08",
+      "ipca": 0.41,
+      "selic": 0.69,
+      "legal": null
+    },
+    {
+      "month": "2012-09",
+      "ipca": 0.57,
+      "selic": 0.54,
+      "legal": null
+    },
+    {
+      "month": "2012-10",
+      "ipca": 0.59,
+      "selic": 0.61,
+      "legal": null
+    },
+    {
+      "month": "2012-11",
+      "ipca": 0.6,
+      "selic": 0.55,
+      "legal": null
+    },
+    {
+      "month": "2012-12",
+      "ipca": 0.79,
+      "selic": 0.55,
+      "legal": null
+    },
+    {
+      "month": "2013-01",
+      "ipca": 0.86,
+      "selic": 0.6,
+      "legal": null
+    },
+    {
+      "month": "2013-02",
+      "ipca": 0.6,
+      "selic": 0.49,
+      "legal": null
+    },
+    {
+      "month": "2013-03",
+      "ipca": 0.47,
+      "selic": 0.55,
+      "legal": null
+    },
+    {
+      "month": "2013-04",
+      "ipca": 0.55,
+      "selic": 0.61,
+      "legal": null
+    },
+    {
+      "month": "2013-05",
+      "ipca": 0.37,
+      "selic": 0.6,
+      "legal": null
+    },
+    {
+      "month": "2013-06",
+      "ipca": 0.26,
+      "selic": 0.61,
+      "legal": null
+    },
+    {
+      "month": "2013-07",
+      "ipca": 0.03,
+      "selic": 0.72,
+      "legal": null
+    },
+    {
+      "month": "2013-08",
+      "ipca": 0.24,
+      "selic": 0.71,
+      "legal": null
+    },
+    {
+      "month": "2013-09",
+      "ipca": 0.35,
+      "selic": 0.71,
+      "legal": null
+    },
+    {
+      "month": "2013-10",
+      "ipca": 0.57,
+      "selic": 0.81,
+      "legal": null
+    },
+    {
+      "month": "2013-11",
+      "ipca": 0.54,
+      "selic": 0.72,
+      "legal": null
+    },
+    {
+      "month": "2013-12",
+      "ipca": 0.92,
+      "selic": 0.79,
+      "legal": null
+    },
+    {
+      "month": "2014-01",
+      "ipca": 0.55,
+      "selic": 0.85,
+      "legal": null
+    },
+    {
+      "month": "2014-02",
+      "ipca": 0.69,
+      "selic": 0.79,
+      "legal": null
+    },
+    {
+      "month": "2014-03",
+      "ipca": 0.92,
+      "selic": 0.77,
+      "legal": null
+    },
+    {
+      "month": "2014-04",
+      "ipca": 0.67,
+      "selic": 0.82,
+      "legal": null
+    },
+    {
+      "month": "2014-05",
+      "ipca": 0.46,
+      "selic": 0.87,
+      "legal": null
+    },
+    {
+      "month": "2014-06",
+      "ipca": 0.4,
+      "selic": 0.82,
+      "legal": null
+    },
+    {
+      "month": "2014-07",
+      "ipca": 0.01,
+      "selic": 0.95,
+      "legal": null
+    },
+    {
+      "month": "2014-08",
+      "ipca": 0.25,
+      "selic": 0.87,
+      "legal": null
+    },
+    {
+      "month": "2014-09",
+      "ipca": 0.57,
+      "selic": 0.91,
+      "legal": null
+    },
+    {
+      "month": "2014-10",
+      "ipca": 0.42,
+      "selic": 0.95,
+      "legal": null
+    },
+    {
+      "month": "2014-11",
+      "ipca": 0.51,
+      "selic": 0.84,
+      "legal": null
+    },
+    {
+      "month": "2014-12",
+      "ipca": 0.78,
+      "selic": 0.96,
+      "legal": null
+    },
+    {
+      "month": "2015-01",
+      "ipca": 1.24,
+      "selic": 0.94,
+      "legal": null
+    },
+    {
+      "month": "2015-02",
+      "ipca": 1.22,
+      "selic": 0.82,
+      "legal": null
+    },
+    {
+      "month": "2015-03",
+      "ipca": 1.32,
+      "selic": 1.04,
+      "legal": null
+    },
+    {
+      "month": "2015-04",
+      "ipca": 0.71,
+      "selic": 0.95,
+      "legal": null
+    },
+    {
+      "month": "2015-05",
+      "ipca": 0.74,
+      "selic": 0.99,
+      "legal": null
+    },
+    {
+      "month": "2015-06",
+      "ipca": 0.79,
+      "selic": 1.07,
+      "legal": null
+    },
+    {
+      "month": "2015-07",
+      "ipca": 0.62,
+      "selic": 1.18,
+      "legal": null
+    },
+    {
+      "month": "2015-08",
+      "ipca": 0.22,
+      "selic": 1.11,
+      "legal": null
+    },
+    {
+      "month": "2015-09",
+      "ipca": 0.54,
+      "selic": 1.11,
+      "legal": null
+    },
+    {
+      "month": "2015-10",
+      "ipca": 0.82,
+      "selic": 1.11,
+      "legal": null
+    },
+    {
+      "month": "2015-11",
+      "ipca": 1.01,
+      "selic": 1.06,
+      "legal": null
+    },
+    {
+      "month": "2015-12",
+      "ipca": 0.96,
+      "selic": 1.16,
+      "legal": null
+    },
+    {
+      "month": "2016-01",
+      "ipca": 1.27,
+      "selic": 1.06,
+      "legal": null
+    },
+    {
+      "month": "2016-02",
+      "ipca": 0.9,
+      "selic": 1.0,
+      "legal": null
+    },
+    {
+      "month": "2016-03",
+      "ipca": 0.43,
+      "selic": 1.16,
+      "legal": null
+    },
+    {
+      "month": "2016-04",
+      "ipca": 0.61,
+      "selic": 1.06,
+      "legal": null
+    },
+    {
+      "month": "2016-05",
+      "ipca": 0.78,
+      "selic": 1.11,
+      "legal": null
+    },
+    {
+      "month": "2016-06",
+      "ipca": 0.35,
+      "selic": 1.16,
+      "legal": null
+    },
+    {
+      "month": "2016-07",
+      "ipca": 0.52,
+      "selic": 1.11,
+      "legal": null
+    },
+    {
+      "month": "2016-08",
+      "ipca": 0.44,
+      "selic": 1.22,
+      "legal": null
+    },
+    {
+      "month": "2016-09",
+      "ipca": 0.08,
+      "selic": 1.11,
+      "legal": null
+    },
+    {
+      "month": "2016-10",
+      "ipca": 0.26,
+      "selic": 1.05,
+      "legal": null
+    },
+    {
+      "month": "2016-11",
+      "ipca": 0.18,
+      "selic": 1.04,
+      "legal": null
+    },
+    {
+      "month": "2016-12",
+      "ipca": 0.3,
+      "selic": 1.12,
+      "legal": null
+    },
+    {
+      "month": "2017-01",
+      "ipca": 0.38,
+      "selic": 1.09,
+      "legal": null
+    },
+    {
+      "month": "2017-02",
+      "ipca": 0.33,
+      "selic": 0.87,
+      "legal": null
+    },
+    {
+      "month": "2017-03",
+      "ipca": 0.25,
+      "selic": 1.05,
+      "legal": null
+    },
+    {
+      "month": "2017-04",
+      "ipca": 0.14,
+      "selic": 0.79,
+      "legal": null
+    },
+    {
+      "month": "2017-05",
+      "ipca": 0.31,
+      "selic": 0.93,
+      "legal": null
+    },
+    {
+      "month": "2017-06",
+      "ipca": -0.23,
+      "selic": 0.81,
+      "legal": null
+    },
+    {
+      "month": "2017-07",
+      "ipca": 0.24,
+      "selic": 0.8,
+      "legal": null
+    },
+    {
+      "month": "2017-08",
+      "ipca": 0.19,
+      "selic": 0.8,
+      "legal": null
+    },
+    {
+      "month": "2017-09",
+      "ipca": 0.16,
+      "selic": 0.64,
+      "legal": null
+    },
+    {
+      "month": "2017-10",
+      "ipca": 0.42,
+      "selic": 0.64,
+      "legal": null
+    },
+    {
+      "month": "2017-11",
+      "ipca": 0.28,
+      "selic": 0.57,
+      "legal": null
+    },
+    {
+      "month": "2017-12",
+      "ipca": 0.44,
+      "selic": 0.54,
+      "legal": null
+    },
+    {
+      "month": "2018-01",
+      "ipca": 0.29,
+      "selic": 0.58,
+      "legal": null
+    },
+    {
+      "month": "2018-02",
+      "ipca": 0.32,
+      "selic": 0.47,
+      "legal": null
+    },
+    {
+      "month": "2018-03",
+      "ipca": 0.09,
+      "selic": 0.53,
+      "legal": null
+    },
+    {
+      "month": "2018-04",
+      "ipca": 0.22,
+      "selic": 0.52,
+      "legal": null
+    },
+    {
+      "month": "2018-05",
+      "ipca": 0.4,
+      "selic": 0.52,
+      "legal": null
+    },
+    {
+      "month": "2018-06",
+      "ipca": 1.26,
+      "selic": 0.52,
+      "legal": null
+    },
+    {
+      "month": "2018-07",
+      "ipca": 0.33,
+      "selic": 0.54,
+      "legal": null
+    },
+    {
+      "month": "2018-08",
+      "ipca": -0.09,
+      "selic": 0.57,
+      "legal": null
+    },
+    {
+      "month": "2018-09",
+      "ipca": 0.48,
+      "selic": 0.47,
+      "legal": null
+    },
+    {
+      "month": "2018-10",
+      "ipca": 0.45,
+      "selic": 0.54,
+      "legal": null
+    },
+    {
+      "month": "2018-11",
+      "ipca": -0.21,
+      "selic": 0.49,
+      "legal": null
+    },
+    {
+      "month": "2018-12",
+      "ipca": 0.15,
+      "selic": 0.49,
+      "legal": null
+    },
+    {
+      "month": "2019-01",
+      "ipca": 0.32,
+      "selic": 0.54,
+      "legal": null
+    },
+    {
+      "month": "2019-02",
+      "ipca": 0.43,
+      "selic": 0.49,
+      "legal": null
+    },
+    {
+      "month": "2019-03",
+      "ipca": 0.75,
+      "selic": 0.47,
+      "legal": null
+    },
+    {
+      "month": "2019-04",
+      "ipca": 0.57,
+      "selic": 0.52,
+      "legal": null
+    },
+    {
+      "month": "2019-05",
+      "ipca": 0.13,
+      "selic": 0.54,
+      "legal": null
+    },
+    {
+      "month": "2019-06",
+      "ipca": 0.01,
+      "selic": 0.47,
+      "legal": null
+    },
+    {
+      "month": "2019-07",
+      "ipca": 0.19,
+      "selic": 0.57,
+      "legal": null
+    },
+    {
+      "month": "2019-08",
+      "ipca": 0.11,
+      "selic": 0.5,
+      "legal": null
+    },
+    {
+      "month": "2019-09",
+      "ipca": -0.04,
+      "selic": 0.46,
+      "legal": null
+    },
+    {
+      "month": "2019-10",
+      "ipca": 0.1,
+      "selic": 0.48,
+      "legal": null
+    },
+    {
+      "month": "2019-11",
+      "ipca": 0.51,
+      "selic": 0.38,
+      "legal": null
+    },
+    {
+      "month": "2019-12",
+      "ipca": 1.15,
+      "selic": 0.37,
+      "legal": null
+    },
+    {
+      "month": "2020-01",
+      "ipca": 0.21,
+      "selic": 0.38,
+      "legal": null
+    },
+    {
+      "month": "2020-02",
+      "ipca": 0.25,
+      "selic": 0.29,
+      "legal": null
+    },
+    {
+      "month": "2020-03",
+      "ipca": 0.07,
+      "selic": 0.34,
+      "legal": null
+    },
+    {
+      "month": "2020-04",
+      "ipca": -0.31,
+      "selic": 0.28,
+      "legal": null
+    },
+    {
+      "month": "2020-05",
+      "ipca": -0.38,
+      "selic": 0.24,
+      "legal": null
+    },
+    {
+      "month": "2020-06",
+      "ipca": 0.26,
+      "selic": 0.21,
+      "legal": null
+    },
+    {
+      "month": "2020-07",
+      "ipca": 0.36,
+      "selic": 0.19,
+      "legal": null
+    },
+    {
+      "month": "2020-08",
+      "ipca": 0.24,
+      "selic": 0.16,
+      "legal": null
+    },
+    {
+      "month": "2020-09",
+      "ipca": 0.64,
+      "selic": 0.16,
+      "legal": null
+    },
+    {
+      "month": "2020-10",
+      "ipca": 0.86,
+      "selic": 0.16,
+      "legal": null
+    },
+    {
+      "month": "2020-11",
+      "ipca": 0.89,
+      "selic": 0.15,
+      "legal": null
+    },
+    {
+      "month": "2020-12",
+      "ipca": 1.35,
+      "selic": 0.16,
+      "legal": null
+    },
+    {
+      "month": "2021-01",
+      "ipca": 0.25,
+      "selic": 0.15,
+      "legal": null
+    },
+    {
+      "month": "2021-02",
+      "ipca": 0.86,
+      "selic": 0.13,
+      "legal": null
+    },
+    {
+      "month": "2021-03",
+      "ipca": 0.93,
+      "selic": 0.2,
+      "legal": null
+    },
+    {
+      "month": "2021-04",
+      "ipca": 0.31,
+      "selic": 0.21,
+      "legal": null
+    },
+    {
+      "month": "2021-05",
+      "ipca": 0.83,
+      "selic": 0.27,
+      "legal": null
+    },
+    {
+      "month": "2021-06",
+      "ipca": 0.53,
+      "selic": 0.31,
+      "legal": null
+    },
+    {
+      "month": "2021-07",
+      "ipca": 0.96,
+      "selic": 0.36,
+      "legal": null
+    },
+    {
+      "month": "2021-08",
+      "ipca": 0.87,
+      "selic": 0.43,
+      "legal": null
+    },
+    {
+      "month": "2021-09",
+      "ipca": 1.16,
+      "selic": 0.44,
+      "legal": null
+    },
+    {
+      "month": "2021-10",
+      "ipca": 1.25,
+      "selic": 0.49,
+      "legal": null
+    },
+    {
+      "month": "2021-11",
+      "ipca": 0.95,
+      "selic": 0.59,
+      "legal": null
+    },
+    {
+      "month": "2021-12",
+      "ipca": 0.73,
+      "selic": 0.77,
+      "legal": null
+    },
+    {
+      "month": "2022-01",
+      "ipca": 0.54,
+      "selic": 0.73,
+      "legal": null
+    },
+    {
+      "month": "2022-02",
+      "ipca": 1.01,
+      "selic": 0.76,
+      "legal": null
+    },
+    {
+      "month": "2022-03",
+      "ipca": 1.62,
+      "selic": 0.93,
+      "legal": null
+    },
+    {
+      "month": "2022-04",
+      "ipca": 1.06,
+      "selic": 0.83,
+      "legal": null
+    },
+    {
+      "month": "2022-05",
+      "ipca": 0.47,
+      "selic": 1.03,
+      "legal": null
+    },
+    {
+      "month": "2022-06",
+      "ipca": 0.67,
+      "selic": 1.02,
+      "legal": null
+    },
+    {
+      "month": "2022-07",
+      "ipca": -0.68,
+      "selic": 1.03,
+      "legal": null
+    },
+    {
+      "month": "2022-08",
+      "ipca": -0.36,
+      "selic": 1.17,
+      "legal": null
+    },
+    {
+      "month": "2022-09",
+      "ipca": -0.29,
+      "selic": 1.07,
+      "legal": null
+    },
+    {
+      "month": "2022-10",
+      "ipca": 0.59,
+      "selic": 1.02,
+      "legal": null
+    },
+    {
+      "month": "2022-11",
+      "ipca": 0.41,
+      "selic": 1.02,
+      "legal": null
+    },
+    {
+      "month": "2022-12",
+      "ipca": 0.62,
+      "selic": 1.12,
+      "legal": null
+    },
+    {
+      "month": "2023-01",
+      "ipca": 0.53,
+      "selic": 1.12,
+      "legal": null
+    },
+    {
+      "month": "2023-02",
+      "ipca": 0.84,
+      "selic": 0.92,
+      "legal": null
+    },
+    {
+      "month": "2023-03",
+      "ipca": 0.71,
+      "selic": 1.17,
+      "legal": null
+    },
+    {
+      "month": "2023-04",
+      "ipca": 0.61,
+      "selic": 0.92,
+      "legal": null
+    },
+    {
+      "month": "2023-05",
+      "ipca": 0.23,
+      "selic": 1.12,
+      "legal": null
+    },
+    {
+      "month": "2023-06",
+      "ipca": -0.08,
+      "selic": 1.07,
+      "legal": null
+    },
+    {
+      "month": "2023-07",
+      "ipca": 0.12,
+      "selic": 1.07,
+      "legal": null
+    },
+    {
+      "month": "2023-08",
+      "ipca": 0.23,
+      "selic": 1.14,
+      "legal": null
+    },
+    {
+      "month": "2023-09",
+      "ipca": 0.26,
+      "selic": 0.97,
+      "legal": null
+    },
+    {
+      "month": "2023-10",
+      "ipca": 0.24,
+      "selic": 1.0,
+      "legal": null
+    },
+    {
+      "month": "2023-11",
+      "ipca": 0.28,
+      "selic": 0.92,
+      "legal": null
+    },
+    {
+      "month": "2023-12",
+      "ipca": 0.56,
+      "selic": 0.89,
+      "legal": null
+    },
+    {
+      "month": "2024-01",
+      "ipca": 0.42,
+      "selic": 0.97,
+      "legal": null
+    },
+    {
+      "month": "2024-02",
+      "ipca": 0.83,
+      "selic": 0.8,
+      "legal": null
+    },
+    {
+      "month": "2024-03",
+      "ipca": 0.16,
+      "selic": 0.83,
+      "legal": null
+    },
+    {
+      "month": "2024-04",
+      "ipca": 0.38,
+      "selic": 0.89,
+      "legal": null
+    },
+    {
+      "month": "2024-05",
+      "ipca": 0.46,
+      "selic": 0.83,
+      "legal": null
+    },
     {
       "month": "2024-06",
       "ipca": 0.21,
